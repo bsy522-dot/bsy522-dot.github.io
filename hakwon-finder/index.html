@@ -514,6 +514,7 @@ var saved = (function(){
   catch(e){ return {}; }
 })();
 var cmpSel = [];                 // 비교로 고른 유일키(최대 3)
+var cmpOpen = false;            // 나란히 비교 시트가 떠 있는지(◁ 한 단계용)
 var CMP_MAX = 3;
 
 function savedIds(){
@@ -650,7 +651,7 @@ $("#homeBtn").addEventListener("click", function(){
 function stateToHash(){
   var p = [];
   function add(k,v){ if(v) p.push(k+"="+encodeURIComponent(v)); }
-  if (view === "saved") return "#v=saved";
+  if (view === "saved") return cmpOpen ? "#v=saved&cmp=1" : "#v=saved";
   if (view === "pick") return "";
   add("s", sido ? sido.slug : "");
   if (view === "sgg") { add("v","sgg"); return p.length? "#"+p.join("&") : ""; }
@@ -700,6 +701,7 @@ window.addEventListener("popstate", function(){
 function applyHash(initial){
   var o = parseHash();
   if (openId && !o.id) closeSheet(true);
+  if (cmpOpen && o.cmp !== "1") closeCompare(true);
   if (o.v === "saved"){ view = "saved"; render(); return; }
   if (!o.s){
     sido = null; sggSel = ""; view = "pick";
@@ -1284,8 +1286,20 @@ function showCompare(){
   s.innerHTML = html;
   $("#backdrop").classList.add("on");
   document.body.style.overflow = "hidden";
-  $("#closeBtn").addEventListener("click", function(){ closeSheet(true); });
+  $("#closeBtn").addEventListener("click", function(){ closeSheet(); });
   s.scrollTop = 0;
+  cmpOpen = true;
+  pushState(false);   /* ◁ 한 번에 이 시트만 닫히도록 칸을 하나 쌓는다 */
+}
+/* 비교 시트 닫기 — 상세 시트(closeSheet)와 같은 규칙:
+   앱이 스스로 닫을 때만 history.back() 으로 쌓아 둔 칸을 되돌린다.
+   ◁ 로 들어온 닫기(popstate)는 silent 라 다시 되돌리지 않는다. */
+function closeCompare(silent){
+  if (!cmpOpen) return;
+  cmpOpen = false;
+  $("#backdrop").classList.remove("on");
+  document.body.style.overflow = "";
+  if (!silent && !navLock) history.back();
 }
 
 /* ── 두 번째 화면: 시군구 고르기 ─────────────────────────────────────── */
@@ -1927,6 +1941,8 @@ function shareCurrent(r){
   }
 }
 function closeSheet(silent){
+  /* 나란히 비교 시트가 떠 있으면 그쪽을 닫는다 — 배경 탭·Esc 도 이 함수를 지난다 */
+  if (cmpOpen && !openId){ closeCompare(silent); return; }
   var was = openId;
   if (silent && !was){ $("#backdrop").classList.remove("on");
     document.body.style.overflow = ""; return; }
