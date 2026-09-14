@@ -638,6 +638,7 @@
   }
 }
 </script>
+<script src="hub-back.js"></script>
 
 <!-- 전역 에러 핸들러 (모듈 로딩 에러 포함) -->
 <script>
@@ -1139,7 +1140,44 @@ function resetSceneObjects() {
 }
 
 // ── 타이틀 플로우 ────────────────────────────────
+// ── 폰 뒤로가기(◁) 한 단계 되돌리기 (hub-back) ───────
+// 본편은 씨이 순차로 진행돼 임의로 '이전 화면'으로 되돌릴 수 없다.
+// 그래서 타이틀 밖(에피소드 진행 중)에선 ◁ 를 '게임 자체 메뉴 열기'로 받고,
+// 메뉴를 닫으면 다시 무장한다. 타이틀에선 칸이 비어 ◁ 가 평소처럼 앱을 닫는다(→ 원허브 복귀).
+let _hbIngame = null;
+function hbOpenPause() {
+  openSettings({
+    cameraLocked: !!(GameState.switcher && GameState.switcher.lockMode),
+    onSave: (s) => {
+      audio.setBGMVolume(s.bgmVolume / 100);
+      audio.setSFXVolume(s.sfxVolume / 100);
+      if (GameState.switcher && !GameState.switcher.lockMode && s.cameraMode) {
+        GameState.switcher.switchTo(s.cameraMode);
+        GameState.switcher.setDefaultMode(s.cameraMode);
+      }
+      hbRearmIngame();
+    },
+    onCancel: () => { hbRearmIngame(); }
+  });
+}
+function hbArmIngame() {
+  if (!window.HubBack || _hbIngame) return;
+  _hbIngame = window.HubBack.push('kh-ingame', () => {
+    _hbIngame = null;
+    // popstate 처리 중에 새 칸을 쌓으면 그 자리에서 다시 닫힌다 → 한 틱 미룬다
+    setTimeout(hbOpenPause, 0);
+  });
+}
+function hbDisarmIngame() {
+  if (_hbIngame && window.HubBack) window.HubBack.pop(_hbIngame);
+  _hbIngame = null;
+}
+// 마이크로태스크로 미뤄야 한다: 버튼으로 닫았으면 같은 틱이라 칸을 재활용하고,
+// ◁ 로 닫힌 경우엔 popstate 처리가 끝난 뒤에 새 칸이 쌓힌다.
+function hbRearmIngame() { Promise.resolve().then(hbArmIngame); }
+
 function showTitle() {
+  hbDisarmIngame();
   setMode('title');
   setHUDScene('title');
   resetSceneObjects();
@@ -1213,6 +1251,7 @@ function hideTitle() {
     document.activeElement.blur();
   }
   if (hudRoot) hudRoot.style.display = '';
+  hbArmIngame();
 }
 
 // ── 에피소드 시작 ────────────────────────────────
@@ -1983,10 +2022,12 @@ function showTargetBar(actionName) {
   const msg = document.getElementById('v8-target-msg');
   if (msg) msg.textContent = `${actionName} 대상을 고르세요`;
   bar.classList.add('v8-show');
+  try { if (window.HubBack) window.HubBack.push('kh-target', () => { cancelTargeting(); }, { replace: true }); } catch (e) {}
 }
 function hideTargetBar() {
   const bar = document.getElementById('v8-target-bar');
   if (bar) bar.classList.remove('v8-show');
+  try { if (window.HubBack) window.HubBack.pop('kh-target'); } catch (e) {}
 }
 
 // ── 공격 미리보기 갱신 (커서 위치의 적 기준) ──────

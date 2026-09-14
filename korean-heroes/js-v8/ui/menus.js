@@ -90,6 +90,7 @@ export function closeAllOverlays() {
     _currentOverlay.parentElement.removeChild(_currentOverlay);
   }
   _currentOverlay = null;
+  try { if (window.HubBack) window.HubBack.pop('kh-item'); } catch (e) {}
 }
 
 // ─────────────────────────────────────────────
@@ -172,6 +173,13 @@ export function showItemSelect(items = [], onPick = null) {
     closeAllOverlays();
   });
   _showOverlay(modal);
+  // 폰 뒤로가기(◁) → [취소]와 동일
+  try {
+    if (window.HubBack) window.HubBack.push('kh-item', () => {
+      if (onPick) onPick(null);
+      closeAllOverlays();
+    });
+  } catch (e) {}
   return modal;
 }
 
