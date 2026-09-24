@@ -307,6 +307,33 @@
     background:var(--surface-2);border:1px solid var(--accent);color:var(--fg);
     border-radius:10px;padding:10px 16px;font-size:13.5px;box-shadow:var(--shadow);
   }
+
+  /* ── 폰 화면 수선 (2026-09-24, 412px·시스템 글자 1.7배) — 이 구간 밖(PC)은 그대로 ──
+     글자를 줄이지 않고, 배치가 큰 글자를 견디게 한다. */
+  @media (max-width:760px){
+    /* 한국어는 낱말 단위로 꺾는다. 너무 긴 한 낱말만 강제로 꺾는다. */
+    body{word-break:keep-all;overflow-wrap:anywhere}
+    /* 머리글: 로고+이름 한 줄만 붙잡아 둔다. 시도·시군구·검색 칸은 내용과 함께 올라간다
+       (목록 화면에서 붙잡힌 머리글이 1.7배 글자에서 화면 절반을 덮던 문제) */
+    header,header > .wrap{display:contents}
+    header .hd{position:sticky;top:0;z-index:40;background:var(--bg);
+      border-bottom:1px solid var(--line);padding:8px 14px;
+      padding-top:calc(8px + env(safe-area-inset-top))}
+    #filters{padding:10px 14px 1px;border-bottom:1px solid var(--line)}
+    /* 곳 수·기준일은 첫 화면 본문과 맨 아래 출처 줄에 이미 있다 — 머리글에서는 뺀다(두 줄 → 한 줄) */
+    #hdsub{display:none}
+    .hd{gap:6px}
+    .iconbtn{height:auto;min-height:40px;min-width:40px;padding:0 6px}
+    /* 첫 화면 '지역 이름으로 찾기' 칸: 흰 기본 상자 → 다른 칸과 같은 어두운 바탕·둥근 모서리 */
+    .picksearch{background:var(--surface);color:var(--fg);border:1px solid var(--line);
+      border-radius:10px;padding:9px 12px;min-height:44px;outline:none;
+      -webkit-appearance:none;appearance:none}
+    .picksearch:focus{border-color:var(--accent)}
+    .picksearch::placeholder,#q::placeholder{color:var(--fg-mute);opacity:1}
+    /* 지역 카드: 글자를 모두 위쪽에 가지런히. 숫자 줄은 '곳 수'·'시군구 수'를 한 덩어리씩 꺾는다 */
+    .sidobtn{display:flex;flex-direction:column;justify-content:flex-start;min-width:0}
+    .sidobtn .ct .u{display:inline-block;white-space:nowrap}
+  }
 </style>
 </head>
 <body>
@@ -428,6 +455,8 @@ var SIDO_SUBTITLE = {
 
 var $ = function(s){ return document.querySelector(s); };
 var el = function(t,c){ var e=document.createElement(t); if(c)e.className=c; return e; };
+/* 폰 폭(CSS 의 폰 구간과 같은 760px) — 안내 글 길이만 바꾸는 데 쓴다 */
+function isPhoneWidth(){ return !!(window.matchMedia && window.matchMedia("(max-width: 760px)").matches); }
 
 /* ── 초성 ────────────────────────────────────────────────────────────── */
 var CHO = ["ㄱ","ㄲ","ㄴ","ㄷ","ㄸ","ㄹ","ㅁ","ㅂ","ㅃ","ㅅ","ㅆ","ㅇ","ㅈ","ㅉ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ"];
@@ -754,6 +783,7 @@ Promise.all([
   buildSidoSelect();
   buildSortSelect();
   buildToggles();
+  if (isPhoneWidth()) $("#q").placeholder = "학원명·초성 검색";   /* 폰: 검색칸 안내 글이 잘리지 않게 */
   var d = IDX;
   $("#srcline").innerHTML =
     "출처: " + esc(d.source.name) + " · 제공 " + esc(d.source.provider) +
@@ -962,7 +992,8 @@ function renderSidoPicker(){
   }
 
   var ps = el("input","picksearch"); ps.type="search";
-  ps.placeholder = "지역 이름으로 찾기 (예: 광주, 서울)";
+  /* 폰 폭에서는 안내 글을 짧게 — 큰 글자에서 '(예: 광주,'로 잘리던 문제 */
+  ps.placeholder = isPhoneWidth() ? "지역 검색 (예: 광주)" : "지역 이름으로 찾기 (예: 광주, 서울)";
   ps.setAttribute("aria-label","지역 이름으로 찾기");
   ps.value = pickQuery;
   ps.addEventListener("input", function(){
@@ -985,9 +1016,15 @@ function fillSidoGrid(g, q){
     hit++;
     var b = el("button","sidobtn"); b.type="button";
     var sub = SIDO_SUBTITLE[r.slug];
-    b.innerHTML = '<div class="nm">'+esc(r.name)+'</div>'+
-                  '<div class="ct">'+won(r.count)+'곳 · 시군구 '+
-                  r.sigungu.filter(function(s){return s.name!=="(주소 불명)";}).length+'</div>'+
+    /* 좁은 칸에서 꺾일 때는 '세종/특별자치시'처럼 뜻 경계에서만(<wbr>) — 폭이 넉넉하면 그대로 한 줄 */
+    var nmHtml = esc(r.name).replace(/(통합특별시|특별자치[시도]|특별시|광역시)$/, "<wbr>$1");
+    var nSgg = r.sigungu.filter(function(s){return s.name!=="(주소 불명)";}).length;
+    /* 폰 폭: '25,497곳'·'시군구 25'를 한 덩어리씩 묶어 '시군/구'처럼 끊기지 않게(PC 는 원래 글 그대로) */
+    var ctHtml = isPhoneWidth()
+      ? '<span class="u">'+won(r.count)+'곳</span> · <span class="u">시군구 '+nSgg+'</span>'
+      : won(r.count)+'곳 · 시군구 '+nSgg;
+    b.innerHTML = '<div class="nm">'+nmHtml+'</div>'+
+                  '<div class="ct">'+ctHtml+'</div>'+
                   (sub ? '<div class="alias">'+esc(sub)+'</div>' : '');
     b.addEventListener("click", function(){
       sido = r; $("#selSido").value = r.slug;
