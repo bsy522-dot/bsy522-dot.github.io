@@ -335,6 +335,39 @@
   .leaflet-bar a{background:var(--surface); color:var(--fg); border-color:var(--line)}
   .leaflet-bar a:hover{background:var(--surface-2)}
   @media (prefers-reduced-motion:reduce){*{transition:none !important}}
+
+  /* ---------- 폰 화면 수선 (2026-09-24, 412px·시스템 글자 1.7배) — 이 구간 밖(PC)은 그대로 ----------
+     글자를 줄이지 않고, 배치가 큰 글자를 견디게 한다. */
+  @media (max-width:760px){
+    /* 한국어는 낱말 단위로 꺾는다('가/까운', '골라주세/요' 방지). 너무 긴 한 낱말만 강제로 꺾는다. */
+    body{word-break:keep-all; overflow-wrap:anywhere}
+    /* '내 주변' + '지역 선택'을 한 줄에 — 큰 글자에서 위아래로 쌓여 조작판이 커지던 문제 */
+    .quick{flex-wrap:nowrap}
+    .qbtn.near{flex:0 0 auto}
+    .qbtn.region{flex:1 1 0; min-width:0}
+    .qbtn.region .lbl{white-space:normal; overflow:visible; text-overflow:clip; line-height:1.25}
+    /* 업종 칩: 폰에선 짧은 이름(헬스장·수영장·종합체육) + 숫자는 아래 작은 줄 → 두 종류가 한 화면에 */
+    .chip[data-short]{flex-direction:column; justify-content:center; gap:0; line-height:1.15; padding:3px 12px}
+    .chip[data-short]::before{content:attr(data-short)}
+    .chip[data-short] .nm{display:none}
+    /* 건수 줄과 목록/지도 버튼을 한 줄에 — 안내 문장은 낱말 단위로 두 줄까지 */
+    .summary{flex-wrap:nowrap}
+    #countLine{flex:1 1 auto; overflow:visible; white-space:normal}
+    /* 목록을 내리면 '내 주변/지역' 줄도 접는다(검색칸·칩·건수 줄은 그대로) — 올리면 다시 나온다 */
+    header.compact .quick{display:none}
+    /* 카드 이름·주소: 말줄임 대신 줄바꿈 */
+    .card .top{align-items:flex-start; flex-wrap:wrap; row-gap:2px}
+    .card .name,.card .addr{white-space:normal; overflow:visible; text-overflow:clip}
+    .card .badge{margin-top:.15em}
+    .kv dd{word-break:keep-all; overflow-wrap:anywhere}
+    /* 시트 제목: 오른쪽 위 ☆·✕ 자리는 첫 줄만 비우고, 둘째 줄부터는 폭을 다 쓴다(긴 상호가 좁게 꺾이던 문제) */
+    .sheet h2{padding-right:0; display:flow-root}
+    .sheet h2::before{content:""; float:right; width:104px; height:40px}
+    /* 지역 시트: 긴 시군구 이름(고양시 일산동구 등)도 잘리지 않게 */
+    .rbtn .rn{white-space:normal; overflow:visible; text-overflow:clip}
+    /* 지도 확대·축소 버튼 누름 영역 40px */
+    .leaflet-touch .leaflet-bar a{width:40px; height:40px; line-height:40px}
+  }
 </style>
 </head>
 <body data-view="list">
@@ -698,12 +731,15 @@ function buildChips(){
   chips.appendChild(fv);
   divChip(chips);
 
+  /* 폰 화면(좁은 폭)에서만 보이는 짧은 이름 — PC 는 원래 이름 그대로(CSS 폰 구간이 전환) */
+  var SHORT_CAT = { "체력단련장업":"헬스장", "수영장업":"수영장", "종합체육시설업":"종합체육" };
   IDX.categories.forEach(function(name, i){
     var b = document.createElement("button");
     b.className = "chip";
     b.dataset.cat = i;
+    if(SHORT_CAT[name]) b.dataset.short = SHORT_CAT[name];
     b.setAttribute("aria-pressed", "true");
-    b.innerHTML = esc(name) + '<span class="cnt">' + fmt(IDX.byCategory[i].open) + "</span>";
+    b.innerHTML = '<span class="nm">' + esc(name) + '</span><span class="cnt">' + fmt(IDX.byCategory[i].open) + "</span>";
     b.addEventListener("click", function(){
       var on = b.getAttribute("aria-pressed") === "true";
       if(on && chips.querySelectorAll("[data-cat][aria-pressed=\"true\"]").length === 1) return;
