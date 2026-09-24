@@ -542,6 +542,44 @@
     flex-direction: row;
     gap: 8px;
   }
+
+  /* ── 폰 화면 수선 (2026-09-24, 412px·시스템 글자 1.7배) — 이 구간 밖(PC)은 그대로 ──
+     글자 크기는 줄이지 않고 배치만 고친다. 게임 조작용 확대 금지(user-scalable=no)는 그대로 둔다.
+     hud.js 가 styles.css 를 이 블록 뒤에 한 번 더 붙이므로, 같은 특이도면 지는 규칙은 'html body' 로 앞세운다. */
+  @media (max-width: 760px) {
+    /* 타이틀: 큰 글자에선 '한국사 / 영웅전' 두 줄 — 줄 간격만 좁혀 세로 차지를 줄인다 */
+    html body #v8-title h1 { line-height: 1.12; }
+    /* 대화창: '▼ 터치하여 계속'이 마지막 대사 줄을 덮던 문제 → 대사 아래 자기 줄로 내린다 */
+    html body #v8-dialogue { padding-bottom: 10px; }
+    html body .v8-dlg-next { position: static; display: block; text-align: right; margin-top: 2px; }
+    /* 설정 창: 'BG/M'·'50/%'처럼 쪼개지던 이름·값 — 폭 고정(42px·44px)을 풀고 한 덩어리로 */
+    html body #v8-settings label[for="v8-bgm-vol"],
+    html body #v8-settings label[for="v8-sfx-vol"] { width: auto !important; min-width: 2.4em; flex: none; white-space: nowrap; }
+    html body #v8-settings .v8-vol-val { width: auto; min-width: 3.2em; flex: none; white-space: nowrap; }
+    html body #v8-settings input[type="range"] { min-width: 0; height: 32px; }
+    /* 고르는 줄은 누름 영역 40px 이상 */
+    html body #v8-settings .v8-settings-row { min-height: 40px; }
+    html body #v8-settings input[type="radio"],
+    html body #v8-settings input[type="checkbox"] { width: 22px; height: 22px; flex: none; }
+    html body #v8-settings label { padding: 6px 0; }
+    /* 창 아래 버튼(취소·저장·닫기)은 창을 내려도 항상 보이게 아래에 붙인다 */
+    html body .v8-modal .v8-row-buttons {
+      position: sticky; z-index: 1;
+      /* 창 아래 안쪽 여백(≤480px 16px · 그 위 24px)까지 덮어 뒤 글이 비치지 않게 */
+      bottom: -16px; margin-bottom: -16px; padding: 10px 0 16px; margin-top: 14px;
+      background: var(--v8-bg2);
+      box-shadow: 0 -10px 12px -8px rgba(0,0,0,.6);
+    }
+    html body .v8-btn { min-height: 40px; }
+    /* 마을 안내 상자: 큰 글자로 상단 바가 두세 줄이 되면 바 아래로 비켜 선다 */
+    html body #v8-explore-hint { top: calc(var(--v8-topbar-h, 44px) + 8px) !important; }
+    /* 상단 ⚙ 버튼: 보이는 크기는 그대로, 누름 영역만 40px 넘게 넓힌다 */
+    html body #v8-btn-settings { position: relative; }
+    html body #v8-btn-settings::after { content: ""; position: absolute; inset: -7px -5px; }
+  }
+  @media (min-width: 481px) and (max-width: 760px) {
+    html body .v8-modal .v8-row-buttons { bottom: -24px; margin-bottom: -24px; padding-bottom: 24px; }
+  }
 </style>
 </head>
 <body>
