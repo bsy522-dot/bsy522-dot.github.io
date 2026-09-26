@@ -482,6 +482,19 @@ function esc(s){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
   });
 }
+/* 2026-09-26: 띄어쓰기 없는 긴 학원명이 낱말 가운데서 끊기던 것(폰 큰 글자) →
+   폰 폭에서만 자연스러운 자리에 꺾을 자리(<wbr>)를 넣는다. 글자는 그대로, 폭이 넉넉하면 한 줄 그대로.
+   자리: 괄호 앞·뒤, 가운뎃점·붙임표 뒤, 꼬리말(본원·분원·캠퍼스·별관·전문·학원·교습소·독서실·공부방·아카데미) 앞, 과목 낱말(국어·영어·수학·논술·미술·음악 등) 앞, 영문·숫자와 한글 사이 */
+var NAME_BRK = /(?<=[)\]·&-])(?=[^\s)\]])|(?<=[^\s(\[])(?=[(\[])|(?<=[가-힣A-Za-z0-9])(?=(?:본원|분원|캠퍼스|별관|신관|본관)(?:학원|교습소)?(?![가-힣]))|(?<=[가-힣A-Za-z0-9])(?=(?:전문)?(?:학원|교습소|공부방|독서실|아카데미)(?![가-힣]))|(?<=[가-힣A-Za-z0-9])(?<![한외])(?=(?:국어|영어|수학|과학|논술|독서|미술|음악|실용음악|피아노|바이올린|태권도|코딩|입시)[가-힣])|(?<=[A-Za-z0-9])(?=[가-힣])|(?<=[가-힣])(?=[A-Za-z0-9])/;
+function nameParts(s){ s = String(s==null?"":s); return isPhoneWidth() ? s.split(NAME_BRK) : [s]; }
+function setName(node, s){
+  node.textContent = "";
+  nameParts(s).forEach(function(p, i){
+    if (i) node.appendChild(document.createElement("wbr"));
+    node.appendChild(document.createTextNode(p));
+  });
+}
+function nameHtml(s){ return nameParts(s).map(esc).join("<wbr>"); }
 function won(n){ return Number(n).toLocaleString("ko-KR"); }
 function ymd(s){
   if(!s || s.length!==8) return "";
@@ -1154,7 +1167,7 @@ function paintSaved(){
     var rowbox = el("div","savedrow");
 
     var main = el("button","cardmain"); main.type = "button";
-    var h = el("h3"); h.textContent = r.n || "(이름 없음)"; main.appendChild(h);
+    var h = el("h3"); setName(h, r.n || "(이름 없음)"); main.appendChild(h);
     var a = el("div","addr");
     a.textContent = r.a || ((r.u || "") + (r.d ? " " + r.d : "")) || "(주소 없음)";
     main.appendChild(a);
@@ -1745,7 +1758,7 @@ function cardOf(row){
   var name = row.light ? row.n : row.rec.n;
   var kind = row.light ? row.k : row.rec.k;
   var realm= row.light ? row.f : row.rec.f;
-  var h = el("h3"); h.textContent = name; main.appendChild(h);
+  var h = el("h3"); setName(h, name); main.appendChild(h);
 
   var a = el("div","addr");
   a.textContent = row.light ? (sido.name+" "+row.sgg) : row.rec.a;
@@ -1883,7 +1896,7 @@ function showSheet(r, noPush){
   if (r.b) rows.push(["기숙사", "운영"]);
   if (r.h) rows.push(["상태", "휴원 중 (교육청 신고 기준)"]);
 
-  var html = '<div class="sheethd"><h2 id="shTitle">'+esc(r.n)+'</h2>'+
+  var html = '<div class="sheethd"><h2 id="shTitle">'+nameHtml(r.n)+'</h2>'+
              '<div class="spacer"></div>'+
              '<button class="iconbtn" id="closeBtn" aria-label="닫기">✕</button></div>';
   html += '<div style="font-size:12px;color:var(--fg-mute);margin-top:2px">'+
