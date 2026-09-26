@@ -1,7 +1,7 @@
 {
-  "name": "한국사 영웅전",
-  "short_name": "한국사영웅전",
-  "description": "한국사 영웅전 — 고조선의 서막. 환웅, 단군, 웅녀와 함께하는 한국사 택티컬 SRPG.",
+  "name": "배움퀘스트로 이사함",
+  "short_name": "배움퀘스트로 이사함",
+  "description": "이제 배움퀘스트에서 만나요",
   "lang": "ko",
   "categories": ["games", "education"],
   "start_url": "./index.html",
@@ -14,5 +14,6 @@
     { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "./icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
+  ],
+  "shortcuts": []
 }
