@@ -1,198 +1,198 @@
 {
  "app": "학원파인더 전국판",
- "built_at": "2026-08-31",
- "basis_date": "20260731",
+ "built_at": "2026-11-28",
+ "basis_date": "20261031",
  "source": {
   "name": "나이스(NEIS) 교육정보 개방 포털 — 학원교습소정보",
   "provider": "교육부 · 17개 시도교육청 (한국교육학술정보원 제공)",
   "url": "https://open.neis.go.kr/portal/data/service/selectServicePage.do?infId=OPEN19220231012134453534385&infSeq=3",
   "license": "출처 표시 조건 자유이용 (open.neis.go.kr 서비스이용약관)",
-  "raw_bytes": 35930190,
-  "raw_rows": 138455,
-  "last_modified_in_data": "20260802"
+  "raw_bytes": 35998801,
+  "raw_rows": 138414,
+  "last_modified_in_data": "20261108"
  },
- "total": 138441,
+ "total": 138400,
  "regions": [
   {
    "name": "서울특별시",
    "slug": "seoul",
-   "count": 25497,
-   "search_bytes": 2622041,
+   "count": 25488,
+   "search_bytes": 2623243,
    "sigungu": [
     {
      "name": "강남구",
      "slug": "sgg01",
-     "count": 3417,
-     "bytes": 1234870,
-     "dong_named": 3400
+     "count": 3437,
+     "bytes": 1239703,
+     "dong_named": 3421
     },
     {
      "name": "강동구",
      "slug": "sgg02",
-     "count": 1422,
-     "bytes": 600178,
-     "dong_named": 1419
+     "count": 1420,
+     "bytes": 605213,
+     "dong_named": 1418
     },
     {
      "name": "강북구",
      "slug": "sgg03",
-     "count": 380,
-     "bytes": 149873,
-     "dong_named": 378
+     "count": 374,
+     "bytes": 147876,
+     "dong_named": 372
     },
     {
      "name": "강서구",
      "slug": "sgg04",
-     "count": 1391,
-     "bytes": 547372,
-     "dong_named": 1391
+     "count": 1378,
+     "bytes": 543655,
+     "dong_named": 1378
     },
     {
      "name": "관악구",
      "slug": "sgg05",
-     "count": 733,
-     "bytes": 282045,
-     "dong_named": 653
+     "count": 738,
+     "bytes": 282510,
+     "dong_named": 659
     },
     {
      "name": "광진구",
      "slug": "sgg06",
-     "count": 729,
-     "bytes": 281557,
-     "dong_named": 727
+     "count": 722,
+     "bytes": 283401,
+     "dong_named": 720
     },
     {
      "name": "구로구",
      "slug": "sgg07",
-     "count": 790,
-     "bytes": 386626,
-     "dong_named": 676
+     "count": 782,
+     "bytes": 382058,
+     "dong_named": 669
     },
     {
      "name": "금천구",
      "slug": "sgg08",
-     "count": 366,
-     "bytes": 156363,
-     "dong_named": 338
+     "count": 360,
+     "bytes": 153748,
+     "dong_named": 332
     },
     {
      "name": "노원구",
      "slug": "sgg09",
-     "count": 1430,
-     "bytes": 585871,
-     "dong_named": 1276
+     "count": 1414,
+     "bytes": 582211,
+     "dong_named": 1265
     },
     {
      "name": "도봉구",
      "slug": "sgg10",
-     "count": 597,
-     "bytes": 246928,
-     "dong_named": 597
+     "count": 601,
+     "bytes": 248123,
+     "dong_named": 601
     },
     {
      "name": "동대문구",
      "slug": "sgg11",
-     "count": 735,
-     "bytes": 297359,
-     "dong_named": 733
+     "count": 736,
+     "bytes": 298794,
+     "dong_named": 734
     },
     {
      "name": "동작구",
      "slug": "sgg12",
-     "count": 927,
-     "bytes": 368193,
+     "count": 926,
+     "bytes": 367996,
      "dong_named": 839
     },
     {
      "name": "마포구",
      "slug": "sgg13",
-     "count": 1164,
-     "bytes": 429914,
-     "dong_named": 1156
+     "count": 1151,
+     "bytes": 425167,
+     "dong_named": 1143
     },
     {
      "name": "서대문구",
      "slug": "sgg14",
-     "count": 747,
-     "bytes": 293361,
+     "count": 749,
+     "bytes": 293770,
      "dong_named": 727
     },
     {
      "name": "서초구",
      "slug": "sgg15",
-     "count": 1827,
-     "bytes": 673462,
-     "dong_named": 1816
+     "count": 1854,
+     "bytes": 683957,
+     "dong_named": 1843
     },
     {
      "name": "성동구",
      "slug": "sgg16",
-     "count": 578,
-     "bytes": 225855,
-     "dong_named": 575
+     "count": 587,
+     "bytes": 230265,
+     "dong_named": 584
     },
     {
      "name": "성북구",
      "slug": "sgg17",
-     "count": 989,
-     "bytes": 393165,
-     "dong_named": 980
+     "count": 986,
+     "bytes": 391383,
+     "dong_named": 977
     },
     {
      "name": "송파구",
      "slug": "sgg18",
-     "count": 1966,
-     "bytes": 807270,
-     "dong_named": 1954
+     "count": 1983,
+     "bytes": 816774,
+     "dong_named": 1971
     },
     {
      "name": "양천구",
      "slug": "sgg19",
      "count": 2105,
-     "bytes": 845594,
+     "bytes": 845863,
      "dong_named": 2104
     },
     {
      "name": "영등포구",
      "slug": "sgg20",
-     "count": 871,
-     "bytes": 401767,
-     "dong_named": 816
+     "count": 869,
+     "bytes": 402545,
+     "dong_named": 814
     },
     {
      "name": "용산구",
      "slug": "sgg21",
-     "count": 242,
-     "bytes": 95090,
-     "dong_named": 239
+     "count": 241,
+     "bytes": 95777,
+     "dong_named": 238
     },
     {
      "name": "은평구",
      "slug": "sgg22",
-     "count": 1080,
-     "bytes": 409492,
-     "dong_named": 1068
+     "count": 1068,
+     "bytes": 404725,
+     "dong_named": 1056
     },
     {
      "name": "종로구",
      "slug": "sgg23",
-     "count": 292,
-     "bytes": 107393,
-     "dong_named": 287
+     "count": 282,
+     "bytes": 104549,
+     "dong_named": 276
     },
     {
      "name": "중구",
      "slug": "sgg24",
-     "count": 161,
-     "bytes": 59786,
-     "dong_named": 159
+     "count": 160,
+     "bytes": 60011,
+     "dong_named": 158
     },
     {
      "name": "중랑구",
      "slug": "sgg25",
-     "count": 557,
-     "bytes": 223936,
-     "dong_named": 551
+     "count": 564,
+     "bytes": 226992,
+     "dong_named": 557
     },
     {
      "name": "(주소 불명)",
@@ -206,220 +206,220 @@
   {
    "name": "부산광역시",
    "slug": "busan",
-   "count": 9103,
-   "search_bytes": 927823,
+   "count": 9077,
+   "search_bytes": 925507,
    "sigungu": [
     {
      "name": "강서구",
      "slug": "sgg00",
-     "count": 652,
-     "bytes": 251124,
-     "dong_named": 647
+     "count": 660,
+     "bytes": 253682,
+     "dong_named": 655
     },
     {
      "name": "금정구",
      "slug": "sgg01",
-     "count": 603,
-     "bytes": 227863,
-     "dong_named": 596
+     "count": 596,
+     "bytes": 224879,
+     "dong_named": 589
     },
     {
      "name": "기장군",
      "slug": "sgg02",
-     "count": 589,
-     "bytes": 217172,
-     "dong_named": 589
+     "count": 592,
+     "bytes": 218708,
+     "dong_named": 592
     },
     {
      "name": "남구",
      "slug": "sgg03",
-     "count": 648,
-     "bytes": 232516,
-     "dong_named": 638
+     "count": 646,
+     "bytes": 232449,
+     "dong_named": 636
     },
     {
      "name": "동구",
      "slug": "sgg04",
-     "count": 113,
-     "bytes": 38867,
-     "dong_named": 113
+     "count": 111,
+     "bytes": 38209,
+     "dong_named": 111
     },
     {
      "name": "동래구",
      "slug": "sgg05",
-     "count": 1148,
-     "bytes": 436127,
-     "dong_named": 1147
+     "count": 1156,
+     "bytes": 441020,
+     "dong_named": 1155
     },
     {
      "name": "부산진구",
      "slug": "sgg06",
-     "count": 905,
-     "bytes": 329582,
-     "dong_named": 901
+     "count": 907,
+     "bytes": 330202,
+     "dong_named": 902
     },
     {
      "name": "북구",
      "slug": "sgg07",
-     "count": 637,
-     "bytes": 239380,
-     "dong_named": 613
+     "count": 632,
+     "bytes": 237799,
+     "dong_named": 607
     },
     {
      "name": "사상구",
      "slug": "sgg08",
-     "count": 269,
-     "bytes": 101943,
-     "dong_named": 266
+     "count": 270,
+     "bytes": 102164,
+     "dong_named": 267
     },
     {
      "name": "사하구",
      "slug": "sgg09",
-     "count": 673,
-     "bytes": 258033,
-     "dong_named": 670
+     "count": 660,
+     "bytes": 253983,
+     "dong_named": 657
     },
     {
      "name": "서구",
      "slug": "sgg10",
-     "count": 223,
-     "bytes": 87254,
-     "dong_named": 220
+     "count": 222,
+     "bytes": 87307,
+     "dong_named": 219
     },
     {
      "name": "수영구",
      "slug": "sgg11",
-     "count": 511,
-     "bytes": 185143,
-     "dong_named": 509
+     "count": 502,
+     "bytes": 181350,
+     "dong_named": 498
     },
     {
      "name": "연제구",
      "slug": "sgg12",
-     "count": 564,
-     "bytes": 212987,
-     "dong_named": 562
+     "count": 567,
+     "bytes": 215008,
+     "dong_named": 565
     },
     {
      "name": "영도구",
      "slug": "sgg13",
-     "count": 128,
-     "bytes": 50155,
-     "dong_named": 128
+     "count": 126,
+     "bytes": 49692,
+     "dong_named": 126
     },
     {
      "name": "중구",
      "slug": "sgg14",
-     "count": 48,
-     "bytes": 16996,
-     "dong_named": 48
+     "count": 47,
+     "bytes": 16657,
+     "dong_named": 47
     },
     {
      "name": "해운대구",
      "slug": "sgg15",
-     "count": 1392,
-     "bytes": 542692,
-     "dong_named": 1387
+     "count": 1383,
+     "bytes": 541949,
+     "dong_named": 1377
     }
    ]
   },
   {
    "name": "대구광역시",
    "slug": "daegu",
-   "count": 8029,
-   "search_bytes": 818853,
+   "count": 7997,
+   "search_bytes": 816336,
    "sigungu": [
     {
      "name": "군위군",
      "slug": "sgg00",
-     "count": 15,
-     "bytes": 6396,
-     "dong_named": 15
+     "count": 14,
+     "bytes": 6061,
+     "dong_named": 14
     },
     {
      "name": "남구",
      "slug": "sgg01",
      "count": 263,
-     "bytes": 104966,
+     "bytes": 105759,
      "dong_named": 260
     },
     {
      "name": "달서구",
      "slug": "sgg02",
-     "count": 1743,
-     "bytes": 678242,
-     "dong_named": 1733
+     "count": 1721,
+     "bytes": 669781,
+     "dong_named": 1711
     },
     {
      "name": "달성군",
      "slug": "sgg03",
-     "count": 764,
-     "bytes": 289032,
-     "dong_named": 764
+     "count": 759,
+     "bytes": 287858,
+     "dong_named": 759
     },
     {
      "name": "동구",
      "slug": "sgg04",
-     "count": 874,
-     "bytes": 330668,
-     "dong_named": 858
+     "count": 868,
+     "bytes": 331181,
+     "dong_named": 853
     },
     {
      "name": "북구",
      "slug": "sgg05",
-     "count": 1169,
-     "bytes": 450753,
-     "dong_named": 1165
+     "count": 1163,
+     "bytes": 448158,
+     "dong_named": 1159
     },
     {
      "name": "서구",
      "slug": "sgg06",
-     "count": 249,
-     "bytes": 94778,
-     "dong_named": 247
+     "count": 250,
+     "bytes": 95316,
+     "dong_named": 248
     },
     {
      "name": "수성구",
      "slug": "sgg07",
-     "count": 2501,
-     "bytes": 963794,
-     "dong_named": 2447
+     "count": 2503,
+     "bytes": 974235,
+     "dong_named": 2450
     },
     {
      "name": "중구",
      "slug": "sgg08",
-     "count": 451,
-     "bytes": 170911,
-     "dong_named": 442
+     "count": 456,
+     "bytes": 172143,
+     "dong_named": 447
     }
    ]
   },
   {
    "name": "인천광역시",
    "slug": "incheon",
-   "count": 6914,
-   "search_bytes": 699583,
+   "count": 6923,
+   "search_bytes": 700674,
    "sigungu": [
     {
      "name": "강화군",
      "slug": "sgg01",
-     "count": 72,
-     "bytes": 27305,
-     "dong_named": 72
+     "count": 71,
+     "bytes": 26937,
+     "dong_named": 71
     },
     {
      "name": "검단구",
      "slug": "sgg02",
-     "count": 22,
-     "bytes": 8002,
-     "dong_named": 22
+     "count": 757,
+     "bytes": 287917,
+     "dong_named": 757
     },
     {
      "name": "계양구",
      "slug": "sgg03",
-     "count": 485,
-     "bytes": 178935,
-     "dong_named": 484
+     "count": 480,
+     "bytes": 177412,
+     "dong_named": 479
     },
     {
      "name": "남구",
@@ -431,79 +431,79 @@
     {
      "name": "남동구",
      "slug": "sgg05",
-     "count": 1110,
-     "bytes": 407705,
-     "dong_named": 1100
+     "count": 1099,
+     "bytes": 402904,
+     "dong_named": 1089
     },
     {
      "name": "동구",
      "slug": "sgg06",
-     "count": 62,
-     "bytes": 22834,
-     "dong_named": 61
+     "count": 60,
+     "bytes": 21927,
+     "dong_named": 59
     },
     {
      "name": "미추홀구",
      "slug": "sgg07",
-     "count": 635,
-     "bytes": 239550,
-     "dong_named": 624
+     "count": 636,
+     "bytes": 242095,
+     "dong_named": 625
     },
     {
      "name": "부평구",
      "slug": "sgg08",
-     "count": 942,
-     "bytes": 358286,
-     "dong_named": 940
+     "count": 940,
+     "bytes": 358669,
+     "dong_named": 938
     },
     {
      "name": "서구",
      "slug": "sgg09",
-     "count": 1761,
-     "bytes": 649950,
-     "dong_named": 1760
+     "count": 6,
+     "bytes": 2102,
+     "dong_named": 6
     },
     {
      "name": "서해구",
      "slug": "sgg10",
-     "count": 20,
-     "bytes": 7254,
-     "dong_named": 19
+     "count": 1058,
+     "bytes": 398620,
+     "dong_named": 1057
     },
     {
      "name": "연수구",
      "slug": "sgg11",
-     "count": 1423,
-     "bytes": 546015,
-     "dong_named": 1417
+     "count": 1422,
+     "bytes": 545621,
+     "dong_named": 1416
     },
     {
      "name": "영종구",
      "slug": "sgg12",
-     "count": 9,
-     "bytes": 3832,
-     "dong_named": 9
+     "count": 31,
+     "bytes": 11028,
+     "dong_named": 31
     },
     {
      "name": "옹진군",
      "slug": "sgg13",
      "count": 5,
-     "bytes": 1599,
+     "bytes": 1644,
      "dong_named": 5
     },
     {
      "name": "제물포구",
      "slug": "sgg14",
-     "count": 2,
-     "bytes": 685,
-     "dong_named": 2
+     "count": 5,
+     "bytes": 1699,
+     "dong_named": 5
     },
     {
      "name": "중구",
      "slug": "sgg15",
-     "count": 351,
-     "bytes": 129497,
-     "dong_named": 348
+     "count": 338,
+     "bytes": 125568,
+     "dong_named": 335
     },
     {
      "name": "(주소 불명)",
@@ -517,85 +517,85 @@
   {
    "name": "대전광역시",
    "slug": "daejeon",
-   "count": 3822,
-   "search_bytes": 381775,
+   "count": 3844,
+   "search_bytes": 384675,
    "sigungu": [
     {
      "name": "대덕구",
      "slug": "sgg00",
-     "count": 305,
-     "bytes": 117491,
-     "dong_named": 304
+     "count": 295,
+     "bytes": 114068,
+     "dong_named": 294
     },
     {
      "name": "동구",
      "slug": "sgg01",
-     "count": 358,
-     "bytes": 133970,
-     "dong_named": 355
+     "count": 362,
+     "bytes": 135388,
+     "dong_named": 359
     },
     {
      "name": "서구",
      "slug": "sgg02",
-     "count": 1494,
-     "bytes": 526742,
-     "dong_named": 1486
+     "count": 1505,
+     "bytes": 537684,
+     "dong_named": 1497
     },
     {
      "name": "유성구",
      "slug": "sgg03",
-     "count": 1179,
-     "bytes": 429413,
-     "dong_named": 1172
+     "count": 1189,
+     "bytes": 438559,
+     "dong_named": 1182
     },
     {
      "name": "중구",
      "slug": "sgg04",
-     "count": 486,
-     "bytes": 179563,
-     "dong_named": 477
+     "count": 493,
+     "bytes": 182468,
+     "dong_named": 484
     }
    ]
   },
   {
    "name": "울산광역시",
    "slug": "ulsan",
-   "count": 3703,
-   "search_bytes": 377866,
+   "count": 3699,
+   "search_bytes": 377775,
    "sigungu": [
     {
      "name": "남구",
      "slug": "sgg00",
-     "count": 1379,
-     "bytes": 496105,
-     "dong_named": 1368
+     "count": 1377,
+     "bytes": 496012,
+     "dong_named": 1365
     },
     {
      "name": "동구",
      "slug": "sgg01",
-     "count": 389,
-     "bytes": 142961,
-     "dong_named": 360
+     "count": 386,
+     "bytes": 143031,
+     "dong_named": 358
     },
     {
      "name": "북구",
      "slug": "sgg02",
-     "count": 744,
-     "bytes": 278747,
-     "dong_named": 706
+     "count": 745,
+     "bytes": 280147,
+     "dong_named": 708
     },
     {
      "name": "울주군",
      "slug": "sgg03",
      "count": 599,
-     "bytes": 222201,
+     "bytes": 222171,
      "dong_named": 599
     },
     {
      "name": "중구",
      "slug": "sgg04",
      "count": 592,
-     "bytes": 213888,
+     "bytes": 214535,
      "dong_named": 570
     }
    ]
@@ -603,366 +603,366 @@
   {
    "name": "세종특별자치시",
    "slug": "sejong",
-   "count": 1751,
-   "search_bytes": 177450,
+   "count": 1754,
+   "search_bytes": 178012,
    "sigungu": [
     {
      "name": "세종특별자치시",
      "slug": "sgg00",
-     "count": 1751,
-     "bytes": 688258,
-     "dong_named": 1745
+     "count": 1754,
+     "bytes": 692000,
+     "dong_named": 1748
     }
    ]
   },
   {
    "name": "경기도",
    "slug": "gyeonggi",
-   "count": 39171,
-   "search_bytes": 3995440,
+   "count": 39208,
+   "search_bytes": 4003127,
    "sigungu": [
     {
      "name": "가평군",
      "slug": "sgg01",
-     "count": 85,
-     "bytes": 29228,
-     "dong_named": 85
+     "count": 81,
+     "bytes": 27965,
+     "dong_named": 81
     },
     {
      "name": "고양시 덕양구",
      "slug": "sgg02",
-     "count": 1389,
-     "bytes": 521025,
-     "dong_named": 1367
+     "count": 1391,
+     "bytes": 523348,
+     "dong_named": 1369
     },
     {
      "name": "고양시 일산동구",
      "slug": "sgg03",
-     "count": 998,
-     "bytes": 388948,
-     "dong_named": 958
+     "count": 991,
+     "bytes": 386419,
+     "dong_named": 952
     },
     {
      "name": "고양시 일산서구",
      "slug": "sgg04",
-     "count": 1034,
-     "bytes": 411321,
-     "dong_named": 1025
+     "count": 1024,
+     "bytes": 407637,
+     "dong_named": 1015
     },
     {
      "name": "과천시",
      "slug": "sgg05",
-     "count": 301,
-     "bytes": 106670,
-     "dong_named": 299
+     "count": 307,
+     "bytes": 108825,
+     "dong_named": 305
     },
     {
      "name": "광명시",
      "slug": "sgg06",
-     "count": 882,
-     "bytes": 335369,
-     "dong_named": 866
+     "count": 893,
+     "bytes": 339384,
+     "dong_named": 879
     },
     {
      "name": "광주시",
      "slug": "sgg07",
-     "count": 806,
-     "bytes": 286645,
-     "dong_named": 796
+     "count": 816,
+     "bytes": 289851,
+     "dong_named": 806
     },
     {
      "name": "구리시",
      "slug": "sgg08",
-     "count": 580,
-     "bytes": 211960,
-     "dong_named": 546
+     "count": 575,
+     "bytes": 209975,
+     "dong_named": 541
     },
     {
      "name": "군포시",
      "slug": "sgg09",
-     "count": 674,
-     "bytes": 263190,
-     "dong_named": 579
+     "count": 675,
+     "bytes": 263595,
+     "dong_named": 582
     },
     {
      "name": "김포시",
      "slug": "sgg10",
-     "count": 1782,
-     "bytes": 638735,
-     "dong_named": 1761
+     "count": 1774,
+     "bytes": 638506,
+     "dong_named": 1753
     },
     {
      "name": "남양주시",
      "slug": "sgg11",
-     "count": 2044,
-     "bytes": 751617,
-     "dong_named": 2017
+     "count": 2043,
+     "bytes": 751634,
+     "dong_named": 2014
     },
     {
      "name": "동두천시",
      "slug": "sgg12",
-     "count": 117,
-     "bytes": 41966,
-     "dong_named": 116
+     "count": 116,
+     "bytes": 41590,
+     "dong_named": 115
     },
     {
      "name": "부천시",
      "slug": "sgg13",
-     "count": 1593,
-     "bytes": 593877,
-     "dong_named": 1584
+     "count": 1561,
+     "bytes": 581651,
+     "dong_named": 1552
     },
     {
      "name": "부천시 소사구",
      "slug": "sgg14",
-     "count": 157,
-     "bytes": 57573,
-     "dong_named": 156
+     "count": 165,
+     "bytes": 61388,
+     "dong_named": 164
     },
     {
      "name": "부천시 오정구",
      "slug": "sgg15",
-     "count": 32,
-     "bytes": 11339,
-     "dong_named": 29
+     "count": 35,
+     "bytes": 12292,
+     "dong_named": 32
     },
     {
      "name": "부천시 원미구",
      "slug": "sgg16",
-     "count": 286,
-     "bytes": 105385,
-     "dong_named": 277
+     "count": 306,
+     "bytes": 114308,
+     "dong_named": 297
     },
     {
      "name": "성남시 분당구",
      "slug": "sgg17",
-     "count": 2270,
-     "bytes": 907830,
-     "dong_named": 2268
+     "count": 2284,
+     "bytes": 914044,
+     "dong_named": 2282
     },
     {
      "name": "성남시 수정구",
      "slug": "sgg18",
-     "count": 655,
-     "bytes": 255338,
-     "dong_named": 653
+     "count": 654,
+     "bytes": 255583,
+     "dong_named": 652
     },
     {
      "name": "성남시 중원구",
      "slug": "sgg19",
-     "count": 377,
-     "bytes": 148560,
-     "dong_named": 377
+     "count": 373,
+     "bytes": 147403,
+     "dong_named": 373
     },
     {
      "name": "수원시 권선구",
      "slug": "sgg20",
-     "count": 874,
-     "bytes": 344308,
-     "dong_named": 866
+     "count": 888,
+     "bytes": 349377,
+     "dong_named": 881
     },
     {
      "name": "수원시 영통구",
      "slug": "sgg21",
-     "count": 1526,
-     "bytes": 582809,
-     "dong_named": 1509
+     "count": 1519,
+     "bytes": 580540,
+     "dong_named": 1502
     },
     {
      "name": "수원시 장안구",
      "slug": "sgg22",
-     "count": 767,
-     "bytes": 300708,
-     "dong_named": 760
+     "count": 763,
+     "bytes": 299433,
+     "dong_named": 756
     },
     {
      "name": "수원시 팔달구",
      "slug": "sgg23",
-     "count": 528,
-     "bytes": 197263,
-     "dong_named": 521
+     "count": 532,
+     "bytes": 198400,
+     "dong_named": 526
     },
     {
      "name": "시흥시",
      "slug": "sgg24",
-     "count": 1461,
-     "bytes": 528355,
-     "dong_named": 1451
+     "count": 1463,
+     "bytes": 528404,
+     "dong_named": 1453
     },
     {
      "name": "안산시 단원구",
      "slug": "sgg25",
-     "count": 712,
-     "bytes": 262071,
-     "dong_named": 702
+     "count": 698,
+     "bytes": 256779,
+     "dong_named": 688
     },
     {
      "name": "안산시 상록구",
      "slug": "sgg26",
-     "count": 513,
-     "bytes": 186721,
-     "dong_named": 507
+     "count": 504,
+     "bytes": 182419,
+     "dong_named": 498
     },
     {
      "name": "안성시",
      "slug": "sgg27",
-     "count": 349,
-     "bytes": 127330,
-     "dong_named": 348
+     "count": 348,
+     "bytes": 126936,
+     "dong_named": 347
     },
     {
      "name": "안양시 동안구",
      "slug": "sgg28",
-     "count": 1349,
-     "bytes": 542855,
-     "dong_named": 1257
+     "count": 1364,
+     "bytes": 548789,
+     "dong_named": 1272
     },
     {
      "name": "안양시 만안구",
      "slug": "sgg29",
-     "count": 474,
-     "bytes": 182313,
-     "dong_named": 461
+     "count": 472,
+     "bytes": 182329,
+     "dong_named": 460
     },
     {
      "name": "양주시",
      "slug": "sgg30",
-     "count": 604,
-     "bytes": 212613,
-     "dong_named": 601
+     "count": 606,
+     "bytes": 213408,
+     "dong_named": 603
     },
     {
      "name": "양평군",
      "slug": "sgg31",
-     "count": 232,
-     "bytes": 80424,
-     "dong_named": 231
+     "count": 234,
+     "bytes": 81073,
+     "dong_named": 233
     },
     {
      "name": "여주시",
      "slug": "sgg32",
-     "count": 164,
-     "bytes": 56519,
-     "dong_named": 161
+     "count": 163,
+     "bytes": 56495,
+     "dong_named": 160
     },
     {
      "name": "연천군",
      "slug": "sgg33",
      "count": 36,
-     "bytes": 12705,
+     "bytes": 12867,
      "dong_named": 36
     },
     {
      "name": "오산시",
      "slug": "sgg34",
-     "count": 564,
-     "bytes": 200372,
-     "dong_named": 563
+     "count": 570,
+     "bytes": 202817,
+     "dong_named": 569
     },
     {
      "name": "용인시 기흥구",
      "slug": "sgg35",
-     "count": 1402,
-     "bytes": 542194,
-     "dong_named": 1338
+     "count": 1404,
+     "bytes": 543440,
+     "dong_named": 1341
     },
     {
      "name": "용인시 수지구",
      "slug": "sgg36",
-     "count": 1439,
-     "bytes": 550064,
-     "dong_named": 1389
+     "count": 1435,
+     "bytes": 549314,
+     "dong_named": 1385
     },
     {
      "name": "용인시 처인구",
      "slug": "sgg37",
-     "count": 571,
-     "bytes": 209068,
-     "dong_named": 560
+     "count": 577,
+     "bytes": 211576,
+     "dong_named": 566
     },
     {
      "name": "의왕시",
      "slug": "sgg38",
-     "count": 350,
-     "bytes": 143545,
-     "dong_named": 302
+     "count": 352,
+     "bytes": 144389,
+     "dong_named": 305
     },
     {
      "name": "의정부시",
      "slug": "sgg39",
-     "count": 1163,
-     "bytes": 418956,
-     "dong_named": 1156
+     "count": 1153,
+     "bytes": 416724,
+     "dong_named": 1146
     },
     {
      "name": "이천시",
      "slug": "sgg40",
-     "count": 586,
-     "bytes": 202306,
-     "dong_named": 571
+     "count": 581,
+     "bytes": 199895,
+     "dong_named": 567
     },
     {
      "name": "파주시",
      "slug": "sgg41",
-     "count": 1348,
-     "bytes": 472586,
-     "dong_named": 1344
+     "count": 1339,
+     "bytes": 469007,
+     "dong_named": 1333
     },
     {
      "name": "평택시",
      "slug": "sgg42",
-     "count": 1368,
-     "bytes": 478610,
-     "dong_named": 1358
+     "count": 1389,
+     "bytes": 486493,
+     "dong_named": 1380
     },
     {
      "name": "포천시",
      "slug": "sgg43",
-     "count": 150,
-     "bytes": 51301,
-     "dong_named": 148
+     "count": 147,
+     "bytes": 50143,
+     "dong_named": 145
     },
     {
      "name": "하남시",
      "slug": "sgg44",
-     "count": 1061,
-     "bytes": 400173,
-     "dong_named": 1056
+     "count": 1057,
+     "bytes": 399514,
+     "dong_named": 1044
     },
     {
      "name": "화성시",
      "slug": "sgg45",
-     "count": 3189,
-     "bytes": 1189736,
-     "dong_named": 3186
+     "count": 3016,
+     "bytes": 1128634,
+     "dong_named": 3013
     },
     {
      "name": "화성시 동탄구",
      "slug": "sgg46",
-     "count": 210,
-     "bytes": 81896,
-     "dong_named": 210
+     "count": 374,
+     "bytes": 146875,
+     "dong_named": 374
     },
     {
      "name": "화성시 만세구",
      "slug": "sgg47",
-     "count": 38,
-     "bytes": 12966,
-     "dong_named": 38
+     "count": 50,
+     "bytes": 18048,
+     "dong_named": 50
     },
     {
      "name": "화성시 병점구",
      "slug": "sgg48",
-     "count": 42,
-     "bytes": 16334,
-     "dong_named": 42
+     "count": 58,
+     "bytes": 22706,
+     "dong_named": 58
     },
     {
      "name": "화성시 효행구",
      "slug": "sgg49",
-     "count": 33,
-     "bytes": 12395,
-     "dong_named": 33
+     "count": 46,
+     "bytes": 17421,
+     "dong_named": 46
     },
     {
      "name": "(주소 불명)",
@@ -976,42 +976,42 @@
   {
    "name": "강원특별자치도",
    "slug": "gangwon",
-   "count": 3208,
-   "search_bytes": 319915,
+   "count": 3192,
+   "search_bytes": 318790,
    "sigungu": [
     {
      "name": "강릉시",
      "slug": "sgg00",
-     "count": 590,
-     "bytes": 215855,
-     "dong_named": 570
+     "count": 576,
+     "bytes": 211593,
+     "dong_named": 559
     },
     {
      "name": "고성군",
      "slug": "sgg01",
      "count": 17,
-     "bytes": 5997,
+     "bytes": 5973,
      "dong_named": 17
     },
     {
      "name": "동해시",
      "slug": "sgg02",
-     "count": 173,
-     "bytes": 61672,
-     "dong_named": 170
+     "count": 174,
+     "bytes": 61967,
+     "dong_named": 171
     },
     {
      "name": "삼척시",
      "slug": "sgg03",
-     "count": 85,
-     "bytes": 28876,
-     "dong_named": 76
+     "count": 81,
+     "bytes": 27662,
+     "dong_named": 72
     },
     {
      "name": "속초시",
      "slug": "sgg04",
      "count": 161,
-     "bytes": 55225,
+     "bytes": 56368,
      "dong_named": 150
     },
     {
@@ -1025,269 +1025,269 @@
      "name": "양양군",
      "slug": "sgg06",
      "count": 32,
-     "bytes": 10960,
+     "bytes": 11168,
      "dong_named": 32
     },
     {
      "name": "영월군",
      "slug": "sgg07",
      "count": 47,
-     "bytes": 16905,
+     "bytes": 16921,
      "dong_named": 47
     },
     {
      "name": "원주시",
      "slug": "sgg08",
-     "count": 1026,
-     "bytes": 372509,
-     "dong_named": 1020
+     "count": 1030,
+     "bytes": 374974,
+     "dong_named": 1024
     },
     {
      "name": "인제군",
      "slug": "sgg09",
-     "count": 38,
-     "bytes": 14905,
-     "dong_named": 38
+     "count": 36,
+     "bytes": 13887,
+     "dong_named": 36
     },
     {
      "name": "정선군",
      "slug": "sgg10",
      "count": 27,
-     "bytes": 11402,
+     "bytes": 11486,
      "dong_named": 27
     },
     {
      "name": "철원군",
      "slug": "sgg11",
-     "count": 59,
-     "bytes": 20989,
-     "dong_named": 59
+     "count": 60,
+     "bytes": 21428,
+     "dong_named": 60
     },
     {
      "name": "춘천시",
      "slug": "sgg12",
-     "count": 703,
-     "bytes": 257714,
-     "dong_named": 703
+     "count": 704,
+     "bytes": 258545,
+     "dong_named": 704
     },
     {
      "name": "태백시",
      "slug": "sgg13",
      "count": 42,
-     "bytes": 14502,
+     "bytes": 14467,
      "dong_named": 42
     },
     {
      "name": "평창군",
      "slug": "sgg14",
-     "count": 32,
-     "bytes": 11001,
-     "dong_named": 32
+     "count": 31,
+     "bytes": 10653,
+     "dong_named": 31
     },
     {
      "name": "홍천군",
      "slug": "sgg15",
-     "count": 81,
-     "bytes": 28774,
-     "dong_named": 81
+     "count": 79,
+     "bytes": 28101,
+     "dong_named": 79
     },
     {
      "name": "화천군",
      "slug": "sgg16",
-     "count": 25,
-     "bytes": 9210,
-     "dong_named": 25
+     "count": 24,
+     "bytes": 8855,
+     "dong_named": 24
     },
     {
      "name": "횡성군",
      "slug": "sgg17",
-     "count": 43,
-     "bytes": 15570,
-     "dong_named": 43
+     "count": 44,
+     "bytes": 16254,
+     "dong_named": 44
     }
    ]
   },
   {
    "name": "충청북도",
    "slug": "chungbuk",
-   "count": 3470,
-   "search_bytes": 343332,
+   "count": 3469,
+   "search_bytes": 343350,
    "sigungu": [
     {
      "name": "괴산군",
      "slug": "sgg00",
      "count": 18,
-     "bytes": 6412,
+     "bytes": 6410,
      "dong_named": 18
     },
     {
      "name": "단양군",
      "slug": "sgg01",
-     "count": 20,
-     "bytes": 7496,
-     "dong_named": 20
+     "count": 19,
+     "bytes": 7002,
+     "dong_named": 19
     },
     {
      "name": "보은군",
      "slug": "sgg02",
-     "count": 24,
-     "bytes": 8410,
-     "dong_named": 24
+     "count": 26,
+     "bytes": 9088,
+     "dong_named": 26
     },
     {
      "name": "영동군",
      "slug": "sgg03",
      "count": 52,
-     "bytes": 18403,
+     "bytes": 18176,
      "dong_named": 52
     },
     {
      "name": "옥천군",
      "slug": "sgg04",
-     "count": 43,
-     "bytes": 15856,
-     "dong_named": 43
+     "count": 44,
+     "bytes": 16143,
+     "dong_named": 44
     },
     {
      "name": "음성군",
      "slug": "sgg05",
-     "count": 109,
-     "bytes": 38749,
-     "dong_named": 109
+     "count": 110,
+     "bytes": 38914,
+     "dong_named": 110
     },
     {
      "name": "제천시",
      "slug": "sgg06",
-     "count": 246,
-     "bytes": 87236,
-     "dong_named": 246
+     "count": 245,
+     "bytes": 86820,
+     "dong_named": 245
     },
     {
      "name": "증평군",
      "slug": "sgg07",
      "count": 69,
-     "bytes": 25508,
+     "bytes": 25714,
      "dong_named": 69
     },
     {
      "name": "진천군",
      "slug": "sgg08",
-     "count": 146,
-     "bytes": 51972,
-     "dong_named": 146
+     "count": 145,
+     "bytes": 51880,
+     "dong_named": 145
     },
     {
      "name": "청주시 상당구",
      "slug": "sgg09",
-     "count": 548,
-     "bytes": 215141,
-     "dong_named": 546
+     "count": 547,
+     "bytes": 214906,
+     "dong_named": 545
     },
     {
      "name": "청주시 서원구",
      "slug": "sgg10",
-     "count": 481,
-     "bytes": 186877,
-     "dong_named": 479
+     "count": 480,
+     "bytes": 186046,
+     "dong_named": 478
     },
     {
      "name": "청주시 청원구",
      "slug": "sgg11",
-     "count": 418,
-     "bytes": 163380,
-     "dong_named": 417
+     "count": 415,
+     "bytes": 162150,
+     "dong_named": 414
     },
     {
      "name": "청주시 흥덕구",
      "slug": "sgg12",
-     "count": 808,
-     "bytes": 318369,
-     "dong_named": 804
+     "count": 810,
+     "bytes": 319351,
+     "dong_named": 805
     },
     {
      "name": "충주시",
      "slug": "sgg13",
-     "count": 488,
-     "bytes": 175049,
-     "dong_named": 486
+     "count": 489,
+     "bytes": 175174,
+     "dong_named": 487
     }
    ]
   },
   {
    "name": "충청남도",
    "slug": "chungnam",
-   "count": 4482,
-   "search_bytes": 443701,
+   "count": 4505,
+   "search_bytes": 446382,
    "sigungu": [
     {
      "name": "계룡시",
      "slug": "sgg01",
-     "count": 113,
-     "bytes": 42727,
-     "dong_named": 112
+     "count": 117,
+     "bytes": 44306,
+     "dong_named": 116
     },
     {
      "name": "공주시",
      "slug": "sgg02",
-     "count": 133,
-     "bytes": 46028,
-     "dong_named": 133
+     "count": 134,
+     "bytes": 46458,
+     "dong_named": 134
     },
     {
      "name": "금산군",
      "slug": "sgg03",
-     "count": 45,
-     "bytes": 15846,
-     "dong_named": 45
+     "count": 44,
+     "bytes": 15463,
+     "dong_named": 44
     },
     {
      "name": "논산시",
      "slug": "sgg04",
-     "count": 165,
-     "bytes": 55561,
-     "dong_named": 164
+     "count": 164,
+     "bytes": 54790,
+     "dong_named": 163
     },
     {
      "name": "당진시",
      "slug": "sgg05",
-     "count": 321,
-     "bytes": 113767,
-     "dong_named": 318
+     "count": 323,
+     "bytes": 114054,
+     "dong_named": 321
     },
     {
      "name": "보령시",
      "slug": "sgg06",
-     "count": 173,
-     "bytes": 60647,
-     "dong_named": 167
+     "count": 172,
+     "bytes": 60166,
+     "dong_named": 166
     },
     {
      "name": "부여군",
      "slug": "sgg07",
-     "count": 49,
-     "bytes": 17129,
-     "dong_named": 49
+     "count": 50,
+     "bytes": 17385,
+     "dong_named": 50
     },
     {
      "name": "서산시",
      "slug": "sgg08",
-     "count": 352,
-     "bytes": 123581,
-     "dong_named": 343
+     "count": 359,
+     "bytes": 125906,
+     "dong_named": 350
     },
     {
      "name": "서천군",
      "slug": "sgg09",
      "count": 56,
-     "bytes": 20110,
+     "bytes": 20027,
      "dong_named": 56
     },
     {
      "name": "아산시",
      "slug": "sgg10",
-     "count": 734,
-     "bytes": 269031,
-     "dong_named": 715
+     "count": 748,
+     "bytes": 275399,
+     "dong_named": 729
     },
     {
      "name": "연기군",
@@ -1299,30 +1299,30 @@
     {
      "name": "예산군",
      "slug": "sgg12",
-     "count": 106,
-     "bytes": 35479,
-     "dong_named": 106
+     "count": 103,
+     "bytes": 34641,
+     "dong_named": 103
     },
     {
      "name": "천안시 동남구",
      "slug": "sgg13",
-     "count": 539,
-     "bytes": 211017,
-     "dong_named": 528
+     "count": 535,
+     "bytes": 210579,
+     "dong_named": 524
     },
     {
      "name": "천안시 서북구",
      "slug": "sgg14",
-     "count": 1303,
-     "bytes": 510551,
-     "dong_named": 1285
+     "count": 1312,
+     "bytes": 512502,
+     "dong_named": 1293
     },
     {
      "name": "청양군",
      "slug": "sgg15",
-     "count": 15,
-     "bytes": 4877,
-     "dong_named": 15
+     "count": 14,
+     "bytes": 4630,
+     "dong_named": 14
     },
     {
      "name": "태안군",
@@ -1334,9 +1334,9 @@
     {
      "name": "홍성군",
      "slug": "sgg17",
-     "count": 205,
-     "bytes": 74696,
-     "dong_named": 205
+     "count": 201,
+     "bytes": 73822,
+     "dong_named": 201
     },
     {
      "name": "(주소 불명)",
@@ -1350,35 +1350,35 @@
   {
    "name": "전북특별자치도",
    "slug": "jeonbuk",
-   "count": 4731,
-   "search_bytes": 475065,
+   "count": 4709,
+   "search_bytes": 473232,
    "sigungu": [
     {
      "name": "고창군",
      "slug": "sgg00",
-     "count": 76,
-     "bytes": 26488,
-     "dong_named": 76
+     "count": 74,
+     "bytes": 25802,
+     "dong_named": 74
     },
     {
      "name": "군산시",
      "slug": "sgg01",
-     "count": 658,
-     "bytes": 226745,
-     "dong_named": 652
+     "count": 651,
+     "bytes": 224463,
+     "dong_named": 645
     },
     {
      "name": "김제시",
      "slug": "sgg02",
-     "count": 106,
-     "bytes": 36697,
-     "dong_named": 103
+     "count": 104,
+     "bytes": 36132,
+     "dong_named": 101
     },
     {
      "name": "남원시",
      "slug": "sgg03",
      "count": 132,
-     "bytes": 45030,
+     "bytes": 44980,
      "dong_named": 124
     },
     {
@@ -1391,36 +1391,36 @@
     {
      "name": "부안군",
      "slug": "sgg05",
-     "count": 55,
-     "bytes": 18227,
-     "dong_named": 55
+     "count": 54,
+     "bytes": 17879,
+     "dong_named": 54
     },
     {
      "name": "순창군",
      "slug": "sgg06",
      "count": 25,
-     "bytes": 8238,
+     "bytes": 8276,
      "dong_named": 25
     },
     {
      "name": "완주군",
      "slug": "sgg07",
-     "count": 205,
-     "bytes": 71986,
-     "dong_named": 205
+     "count": 206,
+     "bytes": 72264,
+     "dong_named": 206
     },
     {
      "name": "익산시",
      "slug": "sgg08",
-     "count": 623,
-     "bytes": 224893,
-     "dong_named": 621
+     "count": 624,
+     "bytes": 224873,
+     "dong_named": 622
     },
     {
      "name": "임실군",
      "slug": "sgg09",
      "count": 21,
-     "bytes": 7825,
+     "bytes": 7824,
      "dong_named": 21
     },
     {
@@ -1433,150 +1433,150 @@
     {
      "name": "전주시 덕진구",
      "slug": "sgg11",
-     "count": 1306,
-     "bytes": 496268,
-     "dong_named": 1296
+     "count": 1294,
+     "bytes": 491810,
+     "dong_named": 1284
     },
     {
      "name": "전주시 완산구",
      "slug": "sgg12",
      "count": 1232,
-     "bytes": 471485,
+     "bytes": 472090,
      "dong_named": 1224
     },
     {
      "name": "정읍시",
      "slug": "sgg13",
-     "count": 229,
-     "bytes": 76682,
-     "dong_named": 217
+     "count": 228,
+     "bytes": 76353,
+     "dong_named": 216
     },
     {
      "name": "진안군",
      "slug": "sgg14",
-     "count": 15,
-     "bytes": 5395,
-     "dong_named": 15
+     "count": 16,
+     "bytes": 5679,
+     "dong_named": 16
     }
    ]
   },
   {
    "name": "전남광주통합특별시",
    "slug": "jeonnam-gwangju",
-   "count": 8300,
-   "search_bytes": 836149,
+   "count": 8285,
+   "search_bytes": 835257,
    "sigungu": [
     {
      "name": "강진군",
      "slug": "sgg01",
-     "count": 34,
-     "bytes": 11233,
-     "dong_named": 34
+     "count": 35,
+     "bytes": 11556,
+     "dong_named": 35
     },
     {
      "name": "고흥군",
      "slug": "sgg02",
-     "count": 48,
-     "bytes": 16725,
-     "dong_named": 48
+     "count": 47,
+     "bytes": 16431,
+     "dong_named": 47
     },
     {
      "name": "곡성군",
      "slug": "sgg03",
      "count": 22,
-     "bytes": 7925,
+     "bytes": 8161,
      "dong_named": 22
     },
     {
      "name": "광산구",
      "slug": "sgg04",
-     "count": 1281,
-     "bytes": 479827,
-     "dong_named": 1278
+     "count": 1266,
+     "bytes": 477772,
+     "dong_named": 1262
     },
     {
      "name": "광양시",
      "slug": "sgg05",
-     "count": 322,
-     "bytes": 110490,
-     "dong_named": 318
+     "count": 320,
+     "bytes": 111175,
+     "dong_named": 316
     },
     {
      "name": "구례군",
      "slug": "sgg06",
-     "count": 25,
-     "bytes": 8205,
-     "dong_named": 25
+     "count": 24,
+     "bytes": 7873,
+     "dong_named": 24
     },
     {
      "name": "나주시",
      "slug": "sgg07",
-     "count": 288,
-     "bytes": 104634,
-     "dong_named": 287
+     "count": 291,
+     "bytes": 105752,
+     "dong_named": 288
     },
     {
      "name": "남구",
      "slug": "sgg08",
-     "count": 914,
-     "bytes": 332400,
-     "dong_named": 914
+     "count": 918,
+     "bytes": 335927,
+     "dong_named": 918
     },
     {
      "name": "담양군",
      "slug": "sgg09",
      "count": 26,
-     "bytes": 8496,
+     "bytes": 8581,
      "dong_named": 26
     },
     {
      "name": "동구",
      "slug": "sgg10",
-     "count": 401,
-     "bytes": 139251,
-     "dong_named": 355
+     "count": 407,
+     "bytes": 142153,
+     "dong_named": 361
     },
     {
      "name": "목포시",
      "slug": "sgg11",
-     "count": 509,
-     "bytes": 179062,
-     "dong_named": 504
+     "count": 508,
+     "bytes": 179888,
+     "dong_named": 503
     },
     {
      "name": "무안군",
      "slug": "sgg12",
-     "count": 341,
-     "bytes": 120408,
-     "dong_named": 341
+     "count": 352,
+     "bytes": 125781,
+     "dong_named": 352
     },
     {
      "name": "보성군",
      "slug": "sgg13",
-     "count": 34,
-     "bytes": 11937,
-     "dong_named": 34
+     "count": 36,
+     "bytes": 12673,
+     "dong_named": 36
     },
     {
      "name": "북구",
      "slug": "sgg14",
-     "count": 1325,
-     "bytes": 468348,
-     "dong_named": 1173
+     "count": 1321,
+     "bytes": 470345,
+     "dong_named": 1170
     },
     {
      "name": "서구",
      "slug": "sgg15",
-     "count": 909,
-     "bytes": 328526,
-     "dong_named": 908
+     "count": 901,
+     "bytes": 327825,
+     "dong_named": 900
     },
     {
      "name": "순천시",
      "slug": "sgg16",
-     "count": 715,
-     "bytes": 255896,
-     "dong_named": 711
+     "count": 712,
+     "bytes": 256001,
+     "dong_named": 707
     },
     {
      "name": "신안군",
@@ -1588,72 +1588,72 @@
     {
      "name": "여수시",
      "slug": "sgg18",
-     "count": 639,
-     "bytes": 224885,
-     "dong_named": 629
+     "count": 631,
+     "bytes": 223380,
+     "dong_named": 622
     },
     {
      "name": "영광군",
      "slug": "sgg19",
-     "count": 86,
-     "bytes": 28271,
-     "dong_named": 86
+     "count": 87,
+     "bytes": 28582,
+     "dong_named": 87
     },
     {
      "name": "영암군",
      "slug": "sgg20",
-     "count": 54,
-     "bytes": 19121,
-     "dong_named": 54
+     "count": 55,
+     "bytes": 19569,
+     "dong_named": 55
     },
     {
      "name": "완도군",
      "slug": "sgg21",
      "count": 45,
-     "bytes": 15954,
+     "bytes": 16320,
      "dong_named": 45
     },
     {
      "name": "장성군",
      "slug": "sgg22",
      "count": 47,
-     "bytes": 17064,
+     "bytes": 17130,
      "dong_named": 47
     },
     {
      "name": "장흥군",
      "slug": "sgg23",
      "count": 30,
-     "bytes": 9795,
+     "bytes": 9817,
      "dong_named": 30
     },
     {
      "name": "진도군",
      "slug": "sgg24",
-     "count": 31,
-     "bytes": 10306,
-     "dong_named": 31
+     "count": 30,
+     "bytes": 9988,
+     "dong_named": 30
     },
     {
      "name": "함평군",
      "slug": "sgg25",
-     "count": 16,
-     "bytes": 5176,
-     "dong_named": 16
+     "count": 15,
+     "bytes": 4975,
+     "dong_named": 15
     },
     {
      "name": "해남군",
      "slug": "sgg26",
      "count": 76,
-     "bytes": 25729,
+     "bytes": 25660,
      "dong_named": 76
     },
     {
      "name": "화순군",
      "slug": "sgg27",
-     "count": 77,
-     "bytes": 26149,
-     "dong_named": 77
+     "count": 78,
+     "bytes": 26473,
+     "dong_named": 78
     },
     {
      "name": "(주소 불명)",
@@ -1667,22 +1667,22 @@
   {
    "name": "경상북도",
    "slug": "gyeongbuk",
-   "count": 5737,
-   "search_bytes": 576041,
+   "count": 5752,
+   "search_bytes": 578010,
    "sigungu": [
     {
      "name": "경산시",
      "slug": "sgg00",
-     "count": 678,
-     "bytes": 255319,
-     "dong_named": 676
+     "count": 670,
+     "bytes": 253978,
+     "dong_named": 668
     },
     {
      "name": "경주시",
      "slug": "sgg01",
-     "count": 547,
-     "bytes": 200875,
-     "dong_named": 545
+     "count": 549,
+     "bytes": 201964,
+     "dong_named": 547
     },
     {
      "name": "고령군",
@@ -1695,8 +1695,8 @@
      "name": "구미시",
      "slug": "sgg03",
      "count": 1280,
-     "bytes": 463798,
-     "dong_named": 1203
+     "bytes": 464638,
+     "dong_named": 1205
     },
     {
      "name": "군위군",
@@ -1708,15 +1708,15 @@
     {
      "name": "김천시",
      "slug": "sgg05",
-     "count": 259,
-     "bytes": 95483,
-     "dong_named": 258
+     "count": 261,
+     "bytes": 96078,
+     "dong_named": 260
     },
     {
      "name": "문경시",
      "slug": "sgg06",
      "count": 93,
-     "bytes": 33335,
+     "bytes": 33355,
      "dong_named": 92
     },
     {
@@ -1729,58 +1729,58 @@
     {
      "name": "상주시",
      "slug": "sgg08",
-     "count": 176,
-     "bytes": 62901,
-     "dong_named": 176
+     "count": 177,
+     "bytes": 63449,
+     "dong_named": 177
     },
     {
      "name": "성주군",
      "slug": "sgg09",
-     "count": 37,
-     "bytes": 13058,
-     "dong_named": 37
+     "count": 36,
+     "bytes": 12653,
+     "dong_named": 36
     },
     {
      "name": "안동시",
      "slug": "sgg10",
-     "count": 362,
-     "bytes": 127744,
-     "dong_named": 360
+     "count": 367,
+     "bytes": 129152,
+     "dong_named": 365
     },
     {
      "name": "영덕군",
      "slug": "sgg11",
      "count": 28,
-     "bytes": 9113,
+     "bytes": 9021,
      "dong_named": 28
     },
     {
      "name": "영양군",
      "slug": "sgg12",
-     "count": 13,
-     "bytes": 4726,
-     "dong_named": 13
+     "count": 14,
+     "bytes": 4990,
+     "dong_named": 14
     },
     {
      "name": "영주시",
      "slug": "sgg13",
-     "count": 229,
-     "bytes": 80403,
-     "dong_named": 226
+     "count": 230,
+     "bytes": 81161,
+     "dong_named": 227
     },
     {
      "name": "영천시",
      "slug": "sgg14",
-     "count": 143,
-     "bytes": 52077,
-     "dong_named": 136
+     "count": 141,
+     "bytes": 51376,
+     "dong_named": 134
     },
     {
      "name": "예천군",
      "slug": "sgg15",
-     "count": 114,
-     "bytes": 40274,
-     "dong_named": 114
+     "count": 119,
+     "bytes": 42016,
+     "dong_named": 119
     },
     {
      "name": "울릉군",
@@ -1793,240 +1793,233 @@
      "name": "울진군",
      "slug": "sgg17",
      "count": 75,
-     "bytes": 27156,
+     "bytes": 26794,
      "dong_named": 75
     },
     {
      "name": "의성군",
      "slug": "sgg18",
      "count": 27,
-     "bytes": 9615,
+     "bytes": 9628,
      "dong_named": 27
     },
     {
      "name": "청도군",
      "slug": "sgg19",
      "count": 38,
-     "bytes": 13234,
+     "bytes": 13070,
      "dong_named": 38
     },
     {
      "name": "청송군",
      "slug": "sgg20",
-     "count": 11,
-     "bytes": 3442,
-     "dong_named": 11
+     "count": 10,
+     "bytes": 3133,
+     "dong_named": 10
     },
     {
      "name": "칠곡군",
      "slug": "sgg21",
      "count": 215,
-     "bytes": 75555,
+     "bytes": 75439,
      "dong_named": 215
     },
     {
      "name": "포항시 남구",
      "slug": "sgg22",
-     "count": 555,
-     "bytes": 207825,
-     "dong_named": 546
+     "count": 556,
+     "bytes": 208325,
+     "dong_named": 547
     },
     {
      "name": "포항시 북구",
      "slug": "sgg23",
-     "count": 787,
-     "bytes": 310035,
-     "dong_named": 775
+     "count": 796,
+     "bytes": 313306,
+     "dong_named": 783
     }
    ]
   },
   {
    "name": "경상남도",
    "slug": "gyeongnam",
-   "count": 8758,
-   "search_bytes": 879719,
+   "count": 8734,
+   "search_bytes": 877995,
    "sigungu": [
     {
      "name": "거제시",
-     "slug": "sgg01",
-     "count": 563,
-     "bytes": 208943,
-     "dong_named": 551
+     "slug": "sgg00",
+     "count": 567,
+     "bytes": 209649,
+     "dong_named": 555
     },
     {
      "name": "거창군",
-     "slug": "sgg02",
-     "count": 131,
-     "bytes": 51978,
-     "dong_named": 131
+     "slug": "sgg01",
+     "count": 129,
+     "bytes": 51545,
+     "dong_named": 129
     },
     {
      "name": "고성군",
-     "slug": "sgg03",
-     "count": 78,
-     "bytes": 27142,
-     "dong_named": 78
+     "slug": "sgg02",
+     "count": 77,
+     "bytes": 26822,
+     "dong_named": 77
     },
     {
      "name": "김해시",
-     "slug": "sgg04",
-     "count": 1609,
-     "bytes": 590792,
-     "dong_named": 1604
+     "slug": "sgg03",
+     "count": 1602,
+     "bytes": 589413,
+     "dong_named": 1597
     },
     {
      "name": "남해군",
-     "slug": "sgg05",
+     "slug": "sgg04",
      "count": 45,
-     "bytes": 16590,
+     "bytes": 16679,
      "dong_named": 45
     },
     {
      "name": "밀양시",
-     "slug": "sgg06",
-     "count": 203,
-     "bytes": 72315,
-     "dong_named": 202
+     "slug": "sgg05",
+     "count": 204,
+     "bytes": 72878,
+     "dong_named": 203
     },
     {
      "name": "사천시",
-     "slug": "sgg07",
-     "count": 256,
-     "bytes": 88696,
-     "dong_named": 250
+     "slug": "sgg06",
+     "count": 252,
+     "bytes": 87316,
+     "dong_named": 246
     },
     {
      "name": "산청군",
-     "slug": "sgg08",
-     "count": 28,
-     "bytes": 10535,
-     "dong_named": 28
+     "slug": "sgg07",
+     "count": 27,
+     "bytes": 10170,
+     "dong_named": 27
     },
     {
      "name": "양산시",
-     "slug": "sgg09",
-     "count": 1011,
-     "bytes": 383360,
-     "dong_named": 1008
+     "slug": "sgg08",
+     "count": 1016,
+     "bytes": 384968,
+     "dong_named": 1013
     },
     {
      "name": "의령군",
-     "slug": "sgg10",
+     "slug": "sgg09",
      "count": 23,
      "bytes": 8246,
      "dong_named": 23
     },
     {
      "name": "진주시",
-     "slug": "sgg11",
-     "count": 1225,
-     "bytes": 458366,
-     "dong_named": 1224
+     "slug": "sgg10",
+     "count": 1218,
+     "bytes": 455267,
+     "dong_named": 1217
     },
     {
      "name": "창녕군",
-     "slug": "sgg12",
+     "slug": "sgg11",
      "count": 82,
-     "bytes": 29549,
+     "bytes": 29490,
      "dong_named": 82
     },
     {
      "name": "창원시 마산합포구",
-     "slug": "sgg13",
-     "count": 462,
-     "bytes": 190624,
-     "dong_named": 455
+     "slug": "sgg12",
+     "count": 458,
+     "bytes": 189814,
+     "dong_named": 451
     },
     {
      "name": "창원시 마산회원구",
-     "slug": "sgg14",
-     "count": 499,
-     "bytes": 210788,
-     "dong_named": 497
+     "slug": "sgg13",
+     "count": 495,
+     "bytes": 208939,
+     "dong_named": 493
     },
     {
      "name": "창원시 성산구",
-     "slug": "sgg15",
-     "count": 852,
-     "bytes": 354515,
-     "dong_named": 844
+     "slug": "sgg14",
+     "count": 858,
+     "bytes": 357052,
+     "dong_named": 850
     },
     {
      "name": "창원시 의창구",
-     "slug": "sgg16",
-     "count": 672,
-     "bytes": 284484,
-     "dong_named": 667
+     "slug": "sgg15",
+     "count": 667,
+     "bytes": 281174,
+     "dong_named": 662
     },
     {
      "name": "창원시 진해구",
-     "slug": "sgg17",
-     "count": 513,
-     "bytes": 201141,
-     "dong_named": 513
+     "slug": "sgg16",
+     "count": 510,
+     "bytes": 200486,
+     "dong_named": 510
     },
     {
      "name": "통영시",
-     "slug": "sgg18",
-     "count": 265,
-     "bytes": 95006,
-     "dong_named": 261
+     "slug": "sgg17",
+     "count": 267,
+     "bytes": 95423,
+     "dong_named": 263
     },
     {
      "name": "하동군",
-     "slug": "sgg19",
+     "slug": "sgg18",
      "count": 42,
      "bytes": 15033,
      "dong_named": 42
     },
     {
      "name": "함안군",
-     "slug": "sgg20",
-     "count": 104,
-     "bytes": 37919,
-     "dong_named": 104
+     "slug": "sgg19",
+     "count": 102,
+     "bytes": 37270,
+     "dong_named": 102
     },
     {
      "name": "함양군",
-     "slug": "sgg21",
+     "slug": "sgg20",
      "count": 57,
-     "bytes": 20596,
+     "bytes": 20494,
      "dong_named": 57
     },
     {
      "name": "합천군",
-     "slug": "sgg22",
-     "count": 37,
-     "bytes": 13863,
-     "dong_named": 37
-    },
-    {
-     "name": "(주소 불명)",
-     "slug": "sgg00",
-     "count": 1,
-     "bytes": 219,
-     "dong_named": 0
+     "slug": "sgg21",
+     "count": 36,
+     "bytes": 13421,
+     "dong_named": 36
     }
    ]
   },
   {
    "name": "제주특별자치도",
    "slug": "jeju",
-   "count": 1765,
-   "search_bytes": 174096,
+   "count": 1764,
+   "search_bytes": 174200,
    "sigungu": [
     {
      "name": "서귀포시",
      "slug": "sgg00",
-     "count": 455,
-     "bytes": 171134,
-     "dong_named": 455
+     "count": 454,
+     "bytes": 169766,
+     "dong_named": 454
     },
     {
      "name": "제주시",
      "slug": "sgg01",
      "count": 1310,
-     "bytes": 482077,
+     "bytes": 482629,
      "dong_named": 1305
     }
    ]
@@ -2035,43 +2028,43 @@
  "realms": [
   {
    "name": "입시.검정 및 보습",
-   "count": 77718
+   "count": 77939
   },
   {
    "name": "예능(대)",
-   "count": 35626
+   "count": 35431
   },
   {
    "name": "국제화",
-   "count": 8742
+   "count": 8767
   },
   {
    "name": "종합(대)",
-   "count": 4023
+   "count": 4039
   },
   {
    "name": "직업기술",
-   "count": 3969
+   "count": 3925
   },
   {
    "name": "기타(대)",
-   "count": 3302
+   "count": 3279
   },
   {
    "name": "기예(대)",
-   "count": 2289
+   "count": 2309
   },
   {
    "name": "독서실",
-   "count": 2124
+   "count": 2070
   },
   {
    "name": "인문사회(대)",
-   "count": 438
+   "count": 436
   },
   {
    "name": "정보",
-   "count": 196
+   "count": 191
   },
   {
    "name": "특수교육(대)",
@@ -2085,122 +2078,122 @@
  "kinds": [
   {
    "name": "학원",
-   "count": 95298
+   "count": 95201
   },
   {
    "name": "교습소",
-   "count": 43143
+   "count": 43199
   }
  ],
  "orders": [
   {
    "name": "보통교과",
-   "count": 66332
+   "count": 66392
   },
   {
    "name": "예능(중)",
-   "count": 31940
+   "count": 31672
   },
   {
    "name": "외국어",
-   "count": 7451
+   "count": 7494
   },
   {
    "name": "기타(중)",
-   "count": 2926
-  },
-  {
-   "name": "독서",
-   "count": 1990
+   "count": 2897
   },
   {
    "name": "기예(중)",
+   "count": 1943
+  },
+  {
+   "name": "독서",
    "count": 1940
   },
   {
    "name": "산업응용기술",
-   "count": 1473
+   "count": 1452
   },
   {
    "name": "산업기반기술",
-   "count": 629
-  },
-  {
-   "name": "컴퓨터",
-   "count": 443
+   "count": 612
   },
   {
    "name": "국제",
    "count": 438
   },
   {
+   "name": "컴퓨터",
+   "count": 438
+  },
+  {
    "name": "간호보조기술",
-   "count": 418
+   "count": 412
   },
   {
    "name": "인문사회(중)",
-   "count": 384
+   "count": 386
   },
   {
    "name": "일반서비스",
-   "count": 251
+   "count": 258
   },
   {
    "name": "진학지도",
-   "count": 244
+   "count": 246
   },
   {
    "name": "경영·사무관리",
-   "count": 142
+   "count": 140
   },
   {
    "name": "정보",
-   "count": 142
+   "count": 139
   },
   {
    "name": "산업서비스",
-   "count": 130
+   "count": 128
   },
   {
    "name": "문화관광",
-   "count": 36
+   "count": 35
   },
   {
    "name": "특수교육(중)",
    "count": 11
   }
  ],
- "fee_open": 27062,
- "on_break": 132,
- "tel_shown": 64379,
+ "fee_open": 27416,
+ "on_break": 122,
+ "tel_shown": 63263,
  "tel_dropped": {
-  "원본 공백": 63571,
-  "휴대폰": 5231,
-  "더미": 4388,
-  "형식오류": 872
+  "원본 공백": 64593,
+  "휴대폰": 5375,
+  "더미": 4322,
+  "형식오류": 847
  },
- "dong_named": 136154,
+ "dong_named": 136120,
  "age_counts": {
-  "school": 90960,
-  "infant": 10983,
-  "미표기": 41419,
-  "adult": 5608
+  "school": 91139,
+  "infant": 10930,
+  "미표기": 41244,
+  "adult": 5558
  },
  "cat_counts": {
-  "study": 88878,
-  "essay": 8569,
-  "lang": 32650,
-  "music": 22659,
-  "job": 4722,
-  "etc": 1980,
-  "art": 13950,
-  "read": 2145,
-  "coding": 1645,
-  "(미분류)": 1169,
-  "cook": 793,
-  "beauty": 1064,
-  "dance": 3218,
-  "math2": 152
+  "study": 89156,
+  "essay": 8721,
+  "lang": 32781,
+  "music": 22463,
+  "job": 4671,
+  "etc": 1961,
+  "art": 13866,
+  "read": 2089,
+  "coding": 1612,
+  "(미분류)": 1189,
+  "cook": 783,
+  "beauty": 1050,
+  "dance": 3246,
+  "math2": 148
  },
  "fields": {
   "i": "유일키(시도교육청코드_학원지정번호)",
@@ -2243,17 +2236,17 @@
   ]
  },
  "suppressed": {
-  "수강료 공개인데 값 없음": 106867,
-  "구 우편번호·형식오류": 22065,
-  "읍면동 표기 없음": 2287,
-  "정원 이상치": 34,
-  "수강료 비공개인데 값 있음": 1191,
-  "시군구 판별 불가": 34,
-  "일시수용능력 이상치": 7
+  "수강료 공개인데 값 없음": 106939,
+  "구 우편번호·형식오류": 21355,
+  "읍면동 표기 없음": 2280,
+  "정원 이상치": 35,
+  "수강료 비공개인데 값 있음": 1014,
+  "시군구 판별 불가": 33,
+  "일시수용능력 이상치": 9
  },
  "notes": [
   "원본에 좌표(위경도)가 없어 지도를 제공하지 않는다. 좌표를 임의로 만들지 않았다.",
-  "전화번호는 사업장 유선·대표번호만 싣는다. 01x 휴대폰(5231건)과 000-0000 형태의 더미(4388건)는 제외했다.",
+  "전화번호는 사업장 유선·대표번호만 싣는다. 01x 휴대폰(5375건)과 000-0000 형태의 더미(4322건)는 제외했다.",
   "설립자·원장·강사 등 개인 실명 항목은 원본 API/CSV에 존재하지 않는다.",
   "수강료는 학원이 공개에 동의한 경우에만 원본에 채워져 있다.",
   "평점·후기·인기순위는 원본에 없으며 만들지 않았다.",
