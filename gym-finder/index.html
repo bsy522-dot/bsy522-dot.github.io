@@ -687,6 +687,13 @@ function boot(){
   buildChips();
 
   $("q").addEventListener("input", debounce(refresh, 160));
+  /* Enter: 지역을 아직 안 골랐으면 안내와 함께 지역 고르기 창을 연다(고르면 입력한 검색어가 그대로 적용됨) */
+  $("q").addEventListener("keydown", function(e){
+    if(e.key !== "Enter") return;
+    e.preventDefault();
+    if(!started){ toast("먼저 지역을 고르면 그 지역 안에서 이름으로 찾아요"); openRegionSheet(); }
+    else refresh();
+  });
   $("tabList").addEventListener("click", function(){ setView("list"); });
   $("tabMap").addEventListener("click", function(){ setView("map"); });
   $("nearBtn").addEventListener("click", function(){ nearMe(false); });
@@ -1107,7 +1114,8 @@ function openRegionSheet(step){
 
 /* ============ 필터 ============ */
 function refresh(){
-  if(!started) return;
+  /* 2026-11-28 점검: 지역을 고르기 전엔 검색해도 아무 반응이 없어 '고장'처럼 보였다 → 할 일을 그 자리에서 알려 준다 */
+  if(!started){ if($("q").value.trim()) $("countLine").textContent = "먼저 지역을 골라 주세요"; return; }
   var q = $("q").value.trim();
   var cats = {};
   Array.prototype.forEach.call($("catChips").querySelectorAll("[data-cat]"), function(b){
