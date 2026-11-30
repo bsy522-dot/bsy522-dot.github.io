@@ -780,9 +780,29 @@ function applyHash(initial){
   buildSggSelect();
   var wantId = o.id || "";
   var wantSgg = o.dg || "";
+  /* 2026-11-30 점검: '#s=seoul' 처럼 시도만 담긴 링크로 열면 시도 전체 검색색인(수 MB)을 페이지 로드 때 바로 받았다.
+     검색어·조건·열린 상세가 없으면 받지 않고, 검색창을 누르거나 입력하는 순간(또는 버튼) 받는다. */
+  if (initial && !sggSel && !o.q && !anyFilt && !wantId && !cacheSearch[reg.slug]){
+    searchDeferred = true; mode = "search";
+    renderSearchDeferred();
+    return;
+  }
+  searchDeferred = false;
   loadCurrent(function(){
     if (wantId) openById(wantId, wantSgg);
   });
+}
+
+var searchDeferred = false;
+function renderSearchDeferred(){
+  $("#filters").hidden = false;
+  $("#homeBtn").hidden = false;
+  updateSavedBadge();
+  $("#main").innerHTML = '<div class="empty"><p><b>' + esc(sido.name) + '</b> 전체 ' + won(sido.count) +
+    '곳에서 이름으로 찾습니다.</p><p>위 검색창을 누르면 검색색인(' + Math.round(sido.search_bytes/1024) +
+    'KB)을 받아 옵니다. 지금은 데이터를 쓰지 않았어요.</p>' +
+    '<p><button type="button" class="sidobtn" id="loadSearchNow">전체 목록 지금 불러오기</button></p></div>';
+  $("#loadSearchNow").addEventListener("click", function(){ loadCurrent(); });
 }
 
 /* ── 부팅 ────────────────────────────────────────────────────────────── */
@@ -835,6 +855,9 @@ function buildSidoSelect(){
   $("#selDong").addEventListener("change", function(){
     filt.dong = $("#selDong").value;
     applyAndRender(); pushState(true);
+  });
+  $("#q").addEventListener("focus", function(){
+    if (searchDeferred && view==="list" && mode==="search" && sido && !cacheSearch[sido.slug]) loadCurrent();
   });
   var t=null;
   $("#q").addEventListener("input", function(){
@@ -1488,6 +1511,7 @@ function loadCurrent(done){
     }).catch(fail);
   } else {
     mode = "search";
+    searchDeferred = false;
     if (cacheSearch[sido.slug]){ applyAndRender(); if(done)done(); return; }
     busy("시도 전체 목록을 준비하는 중… (" +
          Math.round(sido.search_bytes/1024) + "KB)");
@@ -1577,6 +1601,7 @@ function matchName(nameNorm, nameCho, q){
 
 function applyAndRender(){
   if (!sido || view !== "list") return;
+  if (searchDeferred && mode === "search" && !cacheSearch[sido.slug]){ loadCurrent(); return; }
   var q = $("#q").value.trim();
   var rows = [];
 

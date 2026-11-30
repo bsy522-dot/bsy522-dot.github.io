@@ -441,7 +441,7 @@
 </main>
 
 <div class="scrim" id="scrim"></div>
-<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetName"></aside>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="시설 상세" aria-labelledby="sheetName"></aside>
 <aside class="sheet" id="regionSheet" role="dialog" aria-modal="true" aria-label="지역 선택"></aside>
 <div class="toast" id="toast"></div>
 
@@ -609,7 +609,8 @@ function toast(msg){
   el.textContent = msg;
   el.classList.add("on");
   clearTimeout(toastT);
-  toastT = setTimeout(function(){ el.classList.remove("on"); }, 2800);
+  /* 사라진 뒤에도 글자가 DOM에 남아 낭독기·페이지 글 추출에 옛 안내가 보이던 문제(2026-11-30) → 숨긴 뒤 글자도 비운다 */
+  toastT = setTimeout(function(){ el.classList.remove("on"); toastT = setTimeout(function(){ if(!el.classList.contains("on")) el.textContent = ""; }, 400); }, 2800);
 }
 
 /* ============ 테마 ============ */
@@ -1115,7 +1116,12 @@ function openRegionSheet(step){
 /* ============ 필터 ============ */
 function refresh(){
   /* 2026-11-28 점검: 지역을 고르기 전엔 검색해도 아무 반응이 없어 '고장'처럼 보였다 → 할 일을 그 자리에서 알려 준다 */
-  if(!started){ if($("q").value.trim()) $("countLine").textContent = "먼저 지역을 골라 주세요"; return; }
+  if(!started){
+    /* 검색어를 지우면 '먼저 지역을 골라 주세요'가 결과 줄에 계속 남던 문제(2026-11-30) → 처음 안내로 되돌린다 */
+    if($("q").value.trim()) $("countLine").textContent = "먼저 지역을 골라 주세요";
+    else if($("countLine").textContent === "먼저 지역을 골라 주세요") $("countLine").textContent = "시작하려면 위치 또는 지역을 골라주세요";
+    return;
+  }
   var q = $("q").value.trim();
   var cats = {};
   Array.prototype.forEach.call($("catChips").querySelectorAll("[data-cat]"), function(b){
@@ -1196,6 +1202,7 @@ function renderMore(){
     if(r._d != null && isFinite(r._d)) meta.push('<span class="d">' + esc(fmtDist(r._d)) + "</span>");
     meta.push(esc(IDX.categories[r.c]));
     if(r.y == null) meta.push("좌표없음");
+    if(r.k > 1) meta.push(r.k + "개 호실(같은 상호·전화)");
 
     var b = document.createElement("button");
     b.className = "cardmain";
@@ -1300,6 +1307,11 @@ function openSheet(r){
     ["주소", r.a],
     ["시군구", r.u]
   ];
+  if(r.k > 1){
+    /* 같은 상호·전화로 신고된 인허가 여러 건을 빌드에서 1곳으로 묶었다 → 나머지 주소를 숨기지 않고 보여 준다 */
+    kv.push(["호실", "같은 상호·전화로 신고된 " + r.k + "건을 1곳으로 묶어 표시"]);
+    if(r.ka && r.ka.length) kv.push(["다른 호실 주소", r.ka.join(" / ")]);
+  }
   if(r._d != null && isFinite(r._d)) kv.push(["거리", fmtDist(r._d)]);
 
   var head =
