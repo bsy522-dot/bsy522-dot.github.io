@@ -1901,6 +1901,38 @@ function parseFees(s){
   });
 }
 
+/* 같은 시군구·같은 과목 학원들의 교습비 가운데값 (2026-12-21)
+   학원마다 공개한 금액의 가운데값을 하나씩 내고, 그것들의 가운데값을 낸다 — 금액을 많이 올린 학원이나
+   아주 비싼 한 곳에 끌려가지 않는다. 비교할 곳이 5곳이 안 되거나 과목을 모르면(또는 섞였으면) 아무것도 안 보여 준다. */
+var FEE_MIN_PEERS = 5;
+function median(a){
+  a = a.slice().sort(function(x,y){ return x-y; });
+  var m = a.length >> 1;
+  return a.length % 2 ? a[m] : Math.round((a[m-1]+a[m])/2);
+}
+function feeMid(p){
+  var nums = String(p||"").split(",").map(function(x){
+    var k = x.lastIndexOf(":"); return k < 0 ? "" : x.slice(k+1).trim();
+  }).filter(function(v){ return /^\d+$/.test(v) && +v > 0; }).map(Number);
+  return nums.length ? median(nums) : 0;
+}
+function feeMidLine(r){
+  if (!r.w || r.w.indexOf(",") >= 0 || !r.u) return "";
+  var cd = catDef(r.w.split(".")[0]);
+  var sub = cd && (cd.subs||[]).filter(function(x){ return x.id === r.w; })[0];
+  var list = Object.keys(cacheSgg).map(function(k){ return cacheSgg[k]; }).filter(function(l){
+    return l.some(function(x){ return x.i === r.i; });
+  })[0];
+  if (!sub || !list) return "";
+  var mids = list.filter(function(x){ return x.w === r.w; }).map(function(x){ return feeMid(x.p); }).filter(Boolean);
+  if (mids.length < FEE_MIN_PEERS) return "";
+  var mine = feeMid(r.p);
+  return '<div class="feemid" style="margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;line-height:1.55">'+
+         esc(r.u)+' '+esc(sub.name)+' 학원 '+won(mids.length)+'곳의 가운데값 <b>'+won(median(mids))+'원</b>'+
+         (mine ? '<br>이 학원 금액의 가운데값 <b>'+won(mine)+'원</b>' : '')+
+         '<div style="font-size:11.5px;color:var(--fg-mute);margin-top:4px">학원마다 월·회당 기준이 다를 수 있어 참고만 해 주세요.</div></div>';
+}
+
 function showSheet(r, noPush){
   if (!r){ return; }
   openId = r.i || "";
@@ -1964,7 +1996,7 @@ function showSheet(r, noPush){
     html += "</ul>"+
             '<div style="font-size:11.5px;color:var(--fg-mute);margin-top:6px">'+
             '원본에 <b>수업 시간·횟수·기간</b>이 없어 월 기준인지 회당인지 알 수 없습니다. '+
-            '같은 과목이 여러 금액으로 등록돼 있으면 범위로 묶어 보여 줍니다.</div></div>';
+            '같은 과목이 여러 금액으로 등록돼 있으면 범위로 묶어 보여 줍니다.</div>'+feeMidLine(r)+'</div>';
   }
 
   if (r.a){
